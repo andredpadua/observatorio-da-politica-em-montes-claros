@@ -1,9 +1,32 @@
 {
  "nomes": {},
- "partidos": {},
+ "partidos": {
+  "3": "Cidadania",
+  "249": "União",
+  "248": "Podemos",
+  "13": "Podemos",
+  "15": "União",
+  "19": "União",
+  "250": "Avante",
+  "252": "União",
+  "2": "Podemos",
+  "23": "Avante"
+ },
  "bios": {},
  "fora": {},
  "titulos": {},
  "mesa": {},
- "mesa_nova": {}
+ "mesa_nova": {
+  "inicio": "2027-01-01",
+  "fonte": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-de-montes-claros-elege-primeira-mulher-para-presidir-a-casa",
+  "cargos": {
+   "16": "Presidente",
+   "21": "Vice-presidente",
+   "248": "1º secretário",
+   "11": "2º secretário"
+  }
+ },
+ "avisos": {
+  "2": "Deixa a cadeira em fevereiro de 2027"
+ }
 }

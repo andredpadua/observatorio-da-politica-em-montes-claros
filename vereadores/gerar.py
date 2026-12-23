@@ -185,10 +185,10 @@ for m in D["mandatos"]:
     fora = str(k) in CUR["fora"]
     conta = collections.Counter(OUTRAS.get(tipo(x), "") for x in autoria[k])
     nome = CUR["nomes"].get(str(k), nome_proprio(q["nome_parlamentar"]))
-    perfis.append({"id": k, "nome": nome, "completo": nome_proprio(q["nome_completo"]), "sexo": q["sexo"],
-        "partido": CUR["partidos"].get(str(k)) or (partidos[fil["partido"]]["sigla"] if fil else ""), "partidoNome": partidos[fil["partido"]]["nome"] if fil and str(k) not in CUR["partidos"] else CUR["partidos"].get(str(k), ""),
+    perfis.append({"id": k, "nome": nome, "completo": re.sub(r" (?:D[aeo]s?|E)(?= )", lambda x: x[0].lower(), nome_proprio(q["nome_completo"])), "sexo": q["sexo"],
+        "partido": CUR["partidos"].get(str(k)) or (partidos[fil["partido"]]["sigla"] if fil else ""), "partidoNome": partidos[fil["partido"]]["nome"] if fil else CUR["partidos"].get(str(k), ""),
         "foto": f"vereadores/fotos/{k}.jpg" if foto.exists() else "", "url": f"{SITE}parlamentar/{k}", "bio": CUR["bios"].get(str(k), ""),
-        "ativo": not fora, "estado": CUR["fora"].get(str(k), ""), "suplente": not m["titular"] or k in CUR.get("suplentes", []), "desde": m["data_inicio_mandato"],
+        "ativo": not fora, "estado": CUR["fora"].get(str(k)) or CUR.get("avisos", {}).get(str(k), ""), "suplente": not m["titular"] or k in CUR.get("suplentes", []), "desde": m["data_inicio_mandato"],
         "mesa": no_genero(na_mesa[k], q["sexo"]) if k in na_mesa else "", "mesaNova": no_genero(futuro[k], q["sexo"]) if k in futuro else "",
         "comissoes": sorted([no_genero(c, q["sexo"]), n] for n, c in em_comissao[k].items()),
         "autor": sorted((i for i in autoria[k] if i in projetos), key=lambda i: (projetos[i]["d"], i), reverse=True),
@@ -201,7 +201,7 @@ if ativos != C["cadeiras"]:
     sys.exit(f"vereadores.js NÃO foi atualizado: {ativos} vereadores em exercício (a Câmara tem {C['cadeiras']})")
 if C["votos"] and not votacoes: sys.exit("vereadores.js NÃO foi atualizado: nenhuma votação nominal")
 dados = {"atualizado": HOJE, "fonte": "Sistema da Câmara (SAPL)", "fonteUrl": SITE, "materia": SITE + "materia/", "mesaNova": nova.get("inicio", "") if futuro else "", "mesaNovaFonte": nova.get("fonte", "") if futuro else "",
-         "semNome": sem_nome, "perfis": perfis, "projetos": projetos, "votacoes": votacoes}
+         "semNome": sem_nome, "temSexo": all(p["sexo"] for p in perfis), "perfis": perfis, "projetos": projetos, "votacoes": votacoes}
 linhas = ",\n".join(f"{json.dumps(k)}:" + (("[\n" + ",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in v) + "\n]") if isinstance(v, list)
     else json.dumps(v, ensure_ascii=False, separators=(",", ":"))) for k, v in dados.items())
 (AQUI.parent / "vereadores.js").write_text(f"/* Gerado por vereadores/gerar.py com dados do SAPL da Câmara de {C['cidade']}. Não edite à mão. */\nconst PERFIS = {{\n" + linhas + "\n};\n", encoding="utf-8")
