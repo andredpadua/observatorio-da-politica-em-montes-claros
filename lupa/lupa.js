@@ -14,7 +14,7 @@
    outro: {nome: "Observatório da Política Mineira", url: BASE + "observatorio-de-minas-gerais/"}};
  const TIPOS = {como: "Como votou", noticias: "Notícias", numeros: "Números", datas: "Datas e prazos", contexto: "Quadros e explicações", quem: "Quem é quem", votacoes: "Votações", projetos: "Projetos de lei", videos: "Vídeos do canal"};
  const CASAS = {estaduais: "Assembleia de Minas", federais: "Câmara dos Deputados", senadores: "Senado"};
- const FORA = new Set(["lupa", "tempo", "comentarios", "instalar", ...Object.keys(CASAS)]); /* abas sem texto próprio para o índice (as três casas entram pelos dados) */
+ const FORA = new Set(["lupa", "parlamentares", "tempo", "comentarios", "instalar", ...Object.keys(CASAS)]); /* abas sem texto próprio para o índice (as três casas entram pelos dados) */
  const POUCOS = 5, PASSO = 20;
 
  const $ = id => document.getElementById(id);
@@ -111,6 +111,15 @@
    ...PERFIS.votacoes.map(v => votacao("camara", "vereadores", v, p => v.v[p.id], {sobre: "Câmara Municipal", oque: expl[v.id], url: site + v.id, fonte})),
    ...Object.entries(PERFIS.projetos).map(([i, x]) => lei(x.r, x.t, x.d, x.st, autores[i] || ["vereadores"], x.n, site + i, fonte, "Câmara Municipal", "vereadores"))];
  }
+ async function doCongresso() { /* sites de cidade: deputados e senadores que nasceram ou moram aqui (parlamentares/lista.js) */
+  if (typeof PARLAMENTARES === "undefined") return [];
+  const nasceu = `Natural de ${SITE_CIDADE.nome} (MG)`, T = await Promise.all(Object.keys(CASAS).map(async casa => {
+   const D = await chega(`${BASE}observatorio-de-minas-gerais/parlamentares/${casa}.json`), P = D.perfis.filter(p => (p.bio || "").includes(nasceu) || PARLAMENTARES.mora[casa + "-" + p.id]);
+   return [...gente(casa, "parlamentares", P, p => [p.mesa && [p.mesa, CASAS[casa]], ...p.funcoes].filter(Boolean).map(([c, o]) => `${c}: ${o}.`).join(" "), casa + "-", CASAS[casa]),
+    ...(P.length ? D.votacoes.map((v, i) => votacao(casa, "parlamentares", v, p => D.perfis.find(x => x.id === p.id)?.v[i], {sobre: CASAS[casa], url: v.u, fonte: CASAS[casa]})) : [])];
+  }));
+  return [...T.flat(), ...PARLAMENTARES.novos.map(x => ({tipo: "quem", aba: "parlamentares", onde: "Assume em 2027", titulo: `${x.nome} (${x.partido})`, texto: `${x.cargo}. ${x.liga}.`, url: x.url, fonte: x.fonte}))];
+ }
  const chega = async u => { const r = await fetch(u); if (!r.ok) throw new Error(r.status); return r.json(); };
  async function daCasa(casa) { /* Minas: perfis e votos num arquivo, projetos de lei em outro */
   const [D, P] = await Promise.all([chega(`parlamentares/${casa}.json`), chega(`parlamentares/busca-${casa}.json`)]), sobre = CASAS[casa], nome = new Map(D.perfis.map(p => [p.id, p.nome]));
@@ -123,6 +132,7 @@
   if (I) return;
   I = [...(typeof EDICOES === "undefined" ? [] : noticias()), ...dasAbas(), ...(MG ? [] : daCamara())].map(pronto);
   if (MG) buscarCasas(Object.keys(CASAS));
+  else doCongresso().then(x => { I.push(...x.map(pronto)); if (q) procurar(); }, () => {});
  }
  let faltam = [];
  function buscarCasas(L) {
