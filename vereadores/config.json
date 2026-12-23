@@ -1,0 +1,33 @@
+{
+ "cidade": "Montes Claros",
+ "sapl": "https://sapl.montesclaros.mg.leg.br/",
+ "legislatura": 38,
+ "cadeiras": 23,
+ "derruba": 12,
+ "votos": false,
+ "autor_parlamentar": 2,
+ "projetos": {
+  "6": "PL",
+  "10": "PL Complementar",
+  "11": "Emenda à Lei Orgânica"
+ },
+ "executivo": [],
+ "veto": [
+  12
+ ],
+ "outras": {
+  "eme": [
+   9,
+   40
+  ],
+  "ind": [
+   2
+  ],
+  "moc": [
+   16
+  ],
+  "req": [
+   4
+  ]
+ }
+}

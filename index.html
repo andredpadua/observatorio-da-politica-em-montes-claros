@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Observatório da Política em Montes Claros</title>
+<!-- previa-link: imagem e textos da prévia ao compartilhar o link (capa enviada pelo André); não remover -->
+<meta name="description" content="Acompanhamento diário da política de Montes Claros (MG): Câmara, Prefeitura, compras e dinheiro público, demandas dos bairros e agenda, sempre com o documento de origem.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Observatório da Política em Montes Claros">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://andredpadua.github.io/observatorio-da-politica-em-montes-claros/">
+<meta property="og:title" content="Observatório da Política em Montes Claros">
+<meta property="og:description" content="Câmara, Prefeitura, dinheiro público e demandas dos bairros de Montes Claros, todo dia e sempre com fonte. Por @andredpadua.">
+<meta property="og:image" content="https://andredpadua.github.io/observatorio-da-politica-em-montes-claros/og-image.jpg">
+<meta property="og:image:secure_url" content="https://andredpadua.github.io/observatorio-da-politica-em-montes-claros/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Observatório da Política em Montes Claros, por @andredpadua">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Observatório da Política em Montes Claros">
+<meta name="twitter:description" content="Câmara, Prefeitura, dinheiro público e demandas dos bairros de Montes Claros, todo dia e sempre com fonte. Por @andredpadua.">
+<meta name="twitter:image" content="https://andredpadua.github.io/observatorio-da-politica-em-montes-claros/og-image.jpg">
+<!-- /previa-link -->
+<!-- app-instalavel: ícone, manifest e service worker do app de tela inicial; não remover -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#123636">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Política MOC">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<script>if("serviceWorker"in navigator&&location.hostname.endsWith("github.io"))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
+<!-- /app-instalavel -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ef,#17110d);--ink:light-dark(#1d1510,#f3e9de);--soft:light-dark(#6b5a4c,#bfae9c);--rust:light-dark(#a8401f,#e8845a);--teal:light-dark(#0d6b73,#5cc3c9);--navy:light-dark(#173b5c,#8fb8dd);--card:light-dark(#fff,#221912);--line:light-dark(#e6d9c9,#3a2b20);--alt:light-dark(#f2e6d6,#1f1610);--ok:light-dark(#2f7a3a,#7fcf8a);--warn:light-dark(#9a6a00,#e8b84a);--bad:light-dark(#a8401f,#e8845a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:140px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.35 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit;text-decoration:none}:is(p,td,dd,small,.src) a{font-weight:600}a:focus-visible{text-decoration:underline}@media(hover:hover){a:hover{text-decoration:underline}}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.scroll{overflow-x:auto}
+/* masthead */
+/* menu à esquerda, um tópico abaixo do outro (pedido do André em 2026-12-22): fixo no computador, gaveta no celular */
+.mast{position:relative;z-index:6;color:var(--bg)}
+/* cabeçalho: ícone, nome, lupa, Tópicos e atalhos (pedido do André em 2026-12-22) */
+.cab{position:sticky;top:0;z-index:4;padding:8px max(12px,env(safe-area-inset-right,0px)) 0 max(12px,env(safe-area-inset-left,0px));background:light-dark(#fffdfa,#221912);border-bottom:1px solid var(--line);--marca:light-dark(#7a1f2b,#f0a3ad)}
+.cab .topo{display:flex;align-items:center;gap:8px}
+.cab .marca{flex:1;display:flex;align-items:center;gap:10px;text-decoration:none}
+.cab .marca img{flex:none;width:46px;height:46px;border-radius:50%}
+.cab .marca strong{font-size:clamp(14px,4.6vw,24px);line-height:1.18;font-weight:600;overflow-wrap:normal}
+.cab .lupa,#menu-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:46px;min-height:46px;border:0;border-radius:23px;background:light-dark(#f2e6d6,#3a2b20);color:var(--ink);font:400 20px "Libre Franklin",sans-serif;text-decoration:none;cursor:pointer}
+#menu-btn{padding:0 14px}.cab .lupa:hover,#menu-btn:hover{background:var(--line)}
+.cab .lupa span{display:none}
+.cab svg{flex:none;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.atalhos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:6px}
+.atalhos a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 0 6px;border-bottom:3px solid transparent;color:var(--soft);font-size:clamp(12px,3.7vw,18px);line-height:1.25;text-decoration:none;overflow-wrap:normal}
+.atalhos a:hover{color:var(--ink)}
+.atalhos a[aria-current]{color:var(--marca);border-color:var(--marca);font-weight:600}
+@media(max-width:385px){.cab .topo,.cab .marca{gap:6px}.cab .marca img{width:40px;height:40px}#menu-btn{padding:0 10px;gap:7px;font-size:18px}.cab .lupa{min-width:44px}}
+@media(max-width:345px){.cab .marca img{display:none}}
+#menu-btn i{width:18px;height:12px;border-block:2px solid;position:relative}#menu-btn i::after{content:"";position:absolute;inset:3px 0 auto;border-top:2px solid}
+.mast .tabs{display:flex;flex-direction:column;gap:4px;overflow-y:auto;overscroll-behavior:contain;padding:12px}
+.mast .tabs a{flex:none;display:flex;align-items:center;min-height:44px;padding:6px 14px;font-size:17px;border-radius:8px;text-decoration:none;font-weight:600;line-height:1.25}
+.mast .tabs a:hover{background:color-mix(in srgb,var(--bg) 14%,transparent)}
+.mast .tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
+.mast .tabs a:focus-visible{outline-color:currentColor;outline-offset:-4px}
+#menu-fundo{position:fixed;inset:0;z-index:5;background:rgb(0 0 0/.5)}
+@media(max-width:999px){
+ .mast .tabs{position:fixed;top:0;bottom:0;left:0;width:min(300px,82vw);background:var(--ink);padding-top:16px;padding-left:max(12px,env(safe-area-inset-left,0px));box-shadow:4px 0 24px rgb(0 0 0/.4);transform:translateX(-105%);visibility:hidden;transition:transform .2s,visibility .2s}
+ .mast.aberto .tabs{transform:none;visibility:visible}
+}
+@media(min-width:1000px){
+ html{scroll-padding-top:90px}
+ body{padding-left:272px}
+ .mast{position:fixed;left:0;top:0;bottom:0;width:272px;display:flex;flex-direction:column;padding-top:104px;background:var(--ink)}
+ .cab{z-index:7;display:flex;align-items:stretch;justify-content:space-between;gap:20px;height:70px;padding:0 max(32px,calc((100vw - 272px)*.04))}
+ .cab .topo{order:2}
+ .cab .marca{position:fixed;left:0;top:0;width:272px;padding:20px 16px 0;color:var(--bg);gap:12px}.cab .marca img{width:54px;height:54px}.cab .marca strong{font-size:19px}
+ .atalhos{flex:0 1 640px;margin:0}.atalhos a{justify-content:center;padding:4px 0 0;font-size:16px}
+ .mast .tabs{margin-block:auto}
+ #menu-btn,#menu-fundo{display:none}
+ .band{padding-left:max(32px,calc((100vw - 272px)*.04));padding-right:max(32px,calc((100vw - 272px)*.04))}
+}
+@media(min-width:1150px){.cab .lupa{align-self:center;padding:0 20px 0 14px;font-size:21px}.cab .lupa span{display:inline}}
+@media(prefers-reduced-motion:reduce){.mast .tabs{transition:none}}
+@media print{body{padding-left:0}.mast,.cab{display:none}}
+.secnav{background:var(--alt);border-bottom:1px solid var(--line)}
+.secnav .wrap{display:flex;gap:4px;padding-block:6px}
+.secnav button{flex:none;font:600 17px "Libre Franklin",sans-serif;min-height:44px;padding:0 12px;background:none;border:0;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:transparent}
+.secnav button:hover{text-decoration-color:currentColor}
+/* hero */
+.hero{color:#fff8f0}
+#divida .hero{background:#173b5c}
+#mineracao .hero{background:#a8401f}
+#cleitinho .hero{background:#4b2c6b}
+#bolso .hero{background:#25603a}
+#seguranca .hero{background:#2b3a47}
+#corrupcao .hero{background:#74440c}
+#impostos .hero{background:#3c4a1e}
+#destaques .hero{background:#7a1f2b}
+#jnb .hero{background:#14452f}
+.jnb-links,.jnb-uf,.jnb-posts{list-style:none;margin:0;padding:0;display:grid;gap:10px}.jnb-uf,.jnb-posts{grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px;align-items:start}.jnb-links a,.jnb-at{display:flex;flex-direction:column;padding:10px 14px;border-radius:8px;text-decoration:none;line-height:1.3}.jnb-links a{background:rgba(255,255,255,.1);color:#fff8f0}.jnb-links a:hover{background:rgba(255,255,255,.2)}.jnb-at{background:var(--card);border:1px solid var(--line);margin-bottom:8px}.jnb-at:hover{border-color:#14452f}.jnb-links b,.jnb-at b{font-weight:800}.jnb-links span,.jnb-at span{font-size:16px;opacity:.85}.jnb-nac{background:var(--alt)}#jnb .instagram-media{min-width:0!important;width:100%!important;max-width:540px;margin:0!important;background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px}#jnb iframe.instagram-media{padding:0;border-radius:8px}
+.rank{counter-reset:r;display:grid;gap:18px}
+.rank article{position:relative;padding-left:50px}
+.rank article::before{counter-increment:r;content:counter(r);position:absolute;left:18px;top:16px;font-size:28px;font-weight:700;color:#7a1f2b;line-height:1}
+@media (prefers-color-scheme:dark){.rank article::before{color:#e89aa5}}
+.rank .tag{text-decoration:none;color:var(--ink)!important;background:var(--alt);border:1px solid var(--line);border-radius:12px;padding:2px 10px;align-self:flex-start}
+.rank .vai{font-weight:600;font-size:17px}
+.pautas{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.pautas a{color:inherit;text-decoration:none}.pautas a:hover,.pautas a:focus-visible{text-decoration:underline}
+/* fotos no formato de publicação do Instagram, 4:5 (pedido do André em 2026-12-22); no item, foco:"20%" escolhe a parte da foto que aparece e foco:"inteira" mostra a imagem sem corte */
+.foto{margin:-20px -20px 4px;position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:6px 6px 0 0;background:var(--alt)}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:var(--foco,50%) 50%;display:block}.foto.inteira img{object-fit:contain}
+.foto figcaption{position:absolute;right:0;bottom:0;max-width:100%;font-size:13px;line-height:1.3;padding:3px 8px;background:rgba(0,0,0,.6);color:#fff;border-top-left-radius:4px}
+.rank article{display:grid;grid-template-columns:1fr;gap:8px}
+.rank .foto{margin:0;border-radius:4px}
+.rank .tag,.rank .vai{justify-self:start}
+@media (min-width:760px){.rank article.com-foto{grid-template-columns:1fr 300px;column-gap:24px}.rank article.com-foto>*{grid-column:1}.rank article.com-foto>.foto{grid-column:2;grid-row:1/span 7;align-self:start}}
+#cleitinho article .tag{color:light-dark(#4b2c6b,#c7a6ec)}
+#bolso article .tag{color:var(--ok)}
+#seguranca article .tag{color:var(--navy)}
+#corrupcao article .tag{color:var(--warn)}
+#impostos article .tag{color:light-dark(#4d5f22,#c3d68a)}
+#impostos .kpi b{color:light-dark(#4d5f22,#c3d68a)}
+#cleitinho .kpi b{color:light-dark(#4b2c6b,#c7a6ec)}#bolso .kpi b{color:var(--ok)}#seguranca .kpi b{color:var(--navy)}
+.status{display:grid;gap:12px}
+.status .big{font-size:clamp(32px,4vw,52px);font-weight:800;line-height:1}
+.status dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:0;font-size:17px}
+.status dt{opacity:.8}.status dd{margin:0;font-weight:600}
+.tally{display:flex;flex-wrap:wrap;gap:8px}
+.tally span{background:rgba(255,255,255,.14);border-radius:12px;padding:3px 10px;font-size:16px}
+.fig ul.ag li{border-color:rgba(255,255,255,.25)}
+.fig .ag .d small{color:#fff8f0;opacity:.8}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(18px,3vw,44px);align-items:center}
+@media(max-width:800px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.kick{font-size:17px;opacity:.9;margin:0 0 10px}
+h1{font-size:clamp(31px,3.6vw,44px);line-height:1.05;font-weight:800;margin:0 0 14px}
+.lead{font-size:21px;margin:0 0 20px;max-width:60ch}
+.meta{display:flex;flex-wrap:wrap;gap:10px 24px;font-size:16px}
+.meta b{font-size:28px;display:block;line-height:1.1}
+.fig{background:rgba(255,255,255,.08);border-radius:8px;padding:16px}
+.fig h2{font-size:20px;margin:0 0 10px;font-weight:600}
+.fig .src{color:#fff8f0;opacity:.8}
+svg.pit{width:100%;height:auto;display:block;border-radius:6px}
+/* bars */
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:3.2em minmax(0,1fr) 5.6em;gap:8px;align-items:center;font-size:16px}
+.bar i{display:block;height:18px;border-radius:2px;background:#f6b37a}
+.bar i.hi{background:#ffd166}
+.bar span:last-child{text-align:right;font-weight:600}
+/* sections */
+h2.sec{font-size:clamp(27px,2.6vw,34px);line-height:1.1;margin:0 0 6px}
+.sub{color:var(--soft);margin:0 0 22px;max-width:72ch}
+section.s:nth-of-type(even){background:var(--alt)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+button.chip{flex:none;font:600 17px "Libre Franklin",sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
+article{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:8px}
+article .tag{font-size:15px;font-weight:600;color:var(--rust)}
+#divida article .tag{color:var(--navy)}
+article h3{font-size:22px;line-height:1.2;margin:0}
+article p{margin:0}
+article .ang{font-size:17px;color:var(--teal);border-top:1px solid var(--line);padding-top:8px;margin-top:auto}
+article .selo{font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--soft)}
+article.apura .docs{font-size:16px;color:var(--soft);margin:0}
+.src{font-size:16px;color:var(--soft)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:28px 32px}
+.kpi b{display:block;font-size:clamp(32px,3.4vw,42px);line-height:1;font-weight:800;color:var(--rust)}
+#divida .kpi b{color:var(--navy)}
+.kpi span{display:block;font-weight:600;margin:8px 0 4px}
+.kpi p{margin:0 0 6px;font-size:17px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px 40px;margin-top:36px}
+.two h3{font-size:22px;margin:0 0 4px}
+.cmp{display:grid;gap:10px;margin-top:12px}
+.cmp div{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;font-size:17px}
+.cmp i{display:block;height:26px;border-radius:3px;background:var(--navy)}
+.cmp i.r{background:var(--rust)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;align-items:end;height:170px;margin-top:12px}
+.steps div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center;font-size:16px}
+.steps i{display:block;background:var(--navy);border-radius:3px 3px 0 0}
+.steps i.e{background:repeating-linear-gradient(135deg,var(--navy) 0 6px,transparent 6px 10px);border:2px solid var(--navy)}
+.steps b{display:block}
+.note{font-size:16px;color:var(--soft);margin-top:8px}
+/* timeline */
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.tl .y{font-weight:800;font-size:22px;color:var(--navy)}
+.tl .v{display:flex;align-items:center;gap:10px;font-weight:600;margin-bottom:2px}
+.tl .v i{display:block;height:12px;background:var(--navy);border-radius:2px;flex:none}
+/* tables */
+table{width:100%;border-collapse:collapse;font-size:17px;background:var(--card)}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:16px;color:var(--soft);font-weight:600}
+td b{font-weight:700}
+.st{display:inline-block;font-size:15px;font-weight:600;padding:2px 10px;border-radius:12px;border:1px solid currentColor;white-space:nowrap}
+.st.ok{color:var(--ok)}.st.pend{color:var(--warn)}.st.fora{color:var(--bad)}
+.st.and{color:var(--teal)}.st.mud{color:var(--warn)}.st.nao{color:var(--bad)}.st.ini{color:var(--soft)}
+.st.tram,.st.vista{color:var(--warn)}.st.apr,.st.vetd{color:var(--ok)}.st.arq{color:var(--bad)}
+.st.inv{color:var(--soft)}.st.op{color:var(--navy)}.st.den{color:var(--warn)}.st.reu{color:var(--bad)}.st.cond{color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}.st.abs{color:var(--ok)}
+.v-sim{color:var(--ok);font-weight:700}.v-nao{color:var(--bad);font-weight:700}
+/* cards list */
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}
+.items > div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px}
+.items h3{font-size:21px;line-height:1.25;margin:4px 0 6px}
+.items p{margin:0 0 8px;font-size:17px}
+.items .when{font-size:16px;font-weight:600;color:var(--soft)}
+/* agenda */
+.ag{list-style:none;margin:0;padding:0}
+.ag li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.ag .d{font-weight:800;font-size:21px;line-height:1.2}
+.ag .d small{display:block;font-weight:600;font-size:15px;color:var(--soft)}
+.ag li.past{opacity:.6}
+.ag p{margin:0}
+@media(max-width:560px){.ag li,.tl li{grid-template-columns:minmax(0,1fr);gap:4px}}
+/* map */
+.map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:800px){.map{grid-template-columns:minmax(0,1fr)}}
+.map figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px}
+.map figcaption{font-size:16px;color:var(--soft);margin-top:6px}
+.map svg{width:100%;height:auto;display:block}
+.map .uf{fill:light-dark(#f2e1cc,#3a2a1e);stroke:var(--soft);stroke-width:2}
+.map .box{fill:none;stroke:var(--ink);stroke-width:3;stroke-dasharray:8 6}
+.map circle{fill:var(--rust);stroke:var(--card);cursor:pointer}
+.map circle.c{fill:var(--card);stroke:var(--rust)}
+.map circle.on{fill:var(--teal);stroke:var(--ink)}
+.map text{fill:var(--ink);font-weight:800;pointer-events:none}
+.map text.w{fill:#fff}
+#mun tr.on td{background:color-mix(in srgb,var(--teal) 14%,transparent)}
+#mun .cb{display:flex;align-items:center;gap:8px}
+#mun .cb i{display:block;height:10px;background:var(--rust);border-radius:2px;flex:none}
+.num{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--rust);color:#fff;font-weight:800;font-size:15px;margin-right:6px}
+.num.c{background:var(--card);color:var(--rust);border:2px solid var(--rust)}
+/* archive & about */
+label{font-weight:600;display:block;margin-bottom:6px}
+input[type=search]{width:100%;max-width:560px;font:18px "Libre Franklin",sans-serif;min-height:48px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+#res .row{padding:12px 0;border-bottom:1px solid var(--line)}
+#res .row a{font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 40px}
+.cols h3{font-size:21px;margin:0 0 6px}
+.cols p{margin:0}
+footer{font-size:16px;color:var(--soft);border-top:1px solid var(--line)}
+.redes{background:#4a2c6d;color:#faf5ee}.redes h2{margin:0 0 4px;font-size:clamp(23px,2vw,27px);font-weight:800}.redes p{margin:0 0 14px;opacity:.9}.redes ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}.redes a{display:inline-flex;flex-direction:column;justify-content:center;min-height:48px;padding:6px 18px;border-radius:26px;border:1px solid color-mix(in srgb,#faf5ee 45%,transparent);text-decoration:none;line-height:1.25}.redes a:hover{background:#faf5ee;color:#4a2c6d}.redes a b{font-weight:800}.redes a span{font-size:16px;opacity:.85}
+main .s.vids,.s.vids{background:#1d1510;color:#fff8f0}
+.vids .sec{color:#fff8f0}.vids .sub{color:#e9dccf}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:22px}
+.vcard{display:block;color:inherit;text-decoration:none;border-radius:8px;overflow:hidden;background:#2a201a;border:1px solid #3a2e26}
+.vcard:hover .vt{text-decoration:underline}
+.vcard:focus-visible{outline:3px solid #ffb4a8;outline-offset:3px}
+.vthumb{position:relative;aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden}
+.vthumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vthumb .ph{position:absolute;inset:auto 0 0 0;padding:10px 14px;font-size:15px;font-weight:600;color:#fff;opacity:.85}
+.vthumb svg{position:relative;width:64px;height:46px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))}
+.vbody{padding:14px 16px 16px}
+.vt{font-weight:700;font-size:20px;line-height:1.3;margin:0 0 6px}
+.vwhy{font-size:16px;color:#e9dccf;margin:0 0 8px}
+.vgo{font-size:16px;font-weight:700;color:#ffb4a8}
+.vframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vmore{margin-top:22px}.vmore a{color:#ffb4a8;font-weight:700}
+.canal{background:#fff8f0;color:#1d1510;border-bottom:1px solid var(--line)}
+:root[data-theme=dark] .canal{background:#2a1d14;color:#f3e9de}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .canal{background:#2a1d14;color:#f3e9de}}
+.canal .wrap{display:flex;align-items:center;gap:8px 14px;padding-block:8px}
+.canal svg{flex:none;width:34px;height:34px;display:block}
+.canal b{white-space:nowrap}
+.canal p{margin:0;font-size:17px;line-height:1.2;min-width:0;hyphens:none}
+.canal .go{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:22px;background:#c4302b;color:#fff;font-size:16px;font-weight:700;text-decoration:none;white-space:nowrap}
+@media(max-width:480px){.canal p{font-size:16px}.canal .wrap{gap:8px 10px}}
+.canal .go:hover{background:#a52520}
+[hidden]{display:none!important}
+@media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft);font-size:15px}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+
+<style>
+/* Montes Claros */
+.secs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}
+.secr{scroll-margin-top:130px}.secr .secc a{font-weight:700;color:var(--teal)}
+.secn{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:10px;border-top:1px solid var(--line);padding-top:10px;font-size:17px}.secn .when{font-size:15px;font-weight:600;color:var(--soft)}
+#p-secnav .chip{min-height:38px;font-size:16px}
+#hoje .hero{background:#7a1f2b}#apuracao .hero{background:#1d4f4f}#camara .hero{background:#4b2c6b}#prefeitura .hero{background:#173b5c}#dinheiro .hero{background:#3c4a1e}#demandas .hero{background:#74440c}#agenda .hero{background:#2b3a47}
+.div article .tag{color:var(--teal)}
+.fig .pautas li{border-top:1px solid rgba(255,255,255,.18);padding-top:6px}
+.bar.wide{grid-template-columns:9.5em minmax(0,1fr) 5.6em}
+.votos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:18px}
+.voto .placar{font-size:17px;border-top:1px solid var(--line);padding-top:8px}
+.voto .lado{font-size:17px}.voto .lado small{color:var(--soft)}
+.albar{display:block;height:8px;background:var(--alt);border-radius:4px;overflow:hidden;margin-top:4px}.albar i{display:block;height:100%;background:#4b2c6b}
+@media (prefers-color-scheme:dark){.albar i{background:#c7a6ec}}
+/* vereadores */
+#vereadores .hero{background:#14452f}
+.irpara{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
+.perfis{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:18px;align-items:start}
+.perfil{gap:14px}
+.perfil .topo{display:grid;grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:start}
+.perfil .topo img,.perfil .semfoto{width:112px;height:140px;object-fit:cover;object-position:top;border-radius:6px;background:var(--alt)}
+.perfil h3{font-size:24px}.perfil .src{margin:2px 0 0}
+.perfil .partido{font-weight:700;margin:4px 0 0}
+.perfil .selos{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.perfil .st{white-space:normal}
+.perfil .st.mesa{color:var(--navy)}
+.perfil h4{font-size:17px;margin:0 0 4px}
+.perfil .func ul{margin:0;padding-left:1.1em;font-size:17px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;border-block:1px solid var(--line);padding-block:12px}
+.nums div{display:flex;flex-direction:column}.nums dd{order:-1;margin:0;font-size:28px;font-weight:800;line-height:1.1}.nums dt{font-size:16px;color:var(--soft);line-height:1.3}
+.perfil details{border-top:1px solid var(--line);padding-top:4px}
+.perfil summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;gap:8px}
+.perfil summary::-webkit-details-marker{display:none}
+.perfil summary::before{content:"+";font-weight:800;font-size:22px;width:1em;color:var(--teal)}.perfil details[open]>summary::before{content:"−"}
+.lst{list-style:none;margin:0 0 12px;padding:0;font-size:17px}
+.lst li{padding:8px 0;border-top:1px solid var(--line)}.lst small{display:block;color:var(--soft);font-size:16px}
+.perfil details h4{margin:10px 0 6px}
+.sub:empty{display:none}
+/* letras-grandes: tamanho e entrelinha na proporção de uma publicação do Instagram (pedido do André em 2026-12-22): texto 18px, entrelinha 1,35; substitui as letras em dobro */
+body{overflow-wrap:break-word}
+p,h1,h2,h3,h4,li,dd,dt,td,summary{overflow-wrap:anywhere}
+@media(min-width:601px){.stack td{overflow-wrap:break-word;hyphens:auto}.stack td,.stack th{padding-inline:7px}}
+@media(max-width:1149px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+button.chip{flex:0 1 auto;max-width:100%;padding-block:6px;text-align:left}
+.tag,.st{white-space:normal!important}
+.nums{grid-template-columns:minmax(0,1fr)}.nums div{flex-direction:row;align-items:baseline;gap:12px}.nums dd{min-width:2.2em}
+@media(max-width:699px){.steps{font-size:14px}.steps div,.steps span,.steps b{font-size:14px;hyphens:none}.status dl{grid-template-columns:minmax(0,1fr)}.status dd{margin-bottom:8px}.fig{padding:14px}.perfil .topo{grid-template-columns:minmax(0,1fr)}.bar.wide{grid-template-columns:minmax(0,1fr) auto}.bar.wide>span:first-child{grid-column:1/-1}.bar.wide{margin-bottom:8px}}
+/* letras do botão "Compartilhar este site" na mesma proporção */
+.canal .wrap .cc-site{font-size:16px}
+/* /letras-grandes */
+</style>
+</head>
+<body>
+<!-- cabeçalho com atalhos e menu: tópicos à esquerda, um abaixo do outro (pedido do André em 2026-12-22); não remover -->
+<header class="cab">
+ <div class="topo">
+  <a class="marca" href="#hoje"><img src="icon-192.png" alt="" width="46" height="46"><strong>Observatório da Política em Montes Claros</strong></a>
+  <a class="lupa" href="#lupa" aria-label="Pesquisar no site"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13ZM15.5 15.5 21 21"/></svg><span>Pesquisar</span></a>
+  <button type="button" id="menu-btn" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i>Tópicos</button>
+ </div>
+ <nav class="atalhos" aria-label="Atalhos">
+  <a href="#hoje"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3.5 21 11M5.5 9.5V20h13V9.5M10 20v-6h4v6"/></svg><span>Início</span></a>
+  <a href="#camara"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5 12 4l9 5.5ZM5.5 10v7.5M10 10v7.5M14 10v7.5M18.5 10v7.5M3 20.5h18"/></svg><span>Câmara</span></a>
+  <a href="#prefeitura"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5V8l8-4.5L20 8v12.5M2.5 20.5h19M8 11h2M14 11h2M8 15h2M14 15h2M11 20.5v-3h2v3"/></svg><span>Prefeitura</span></a>
+  <a href="#agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14.5H4ZM4 10.5h16M8.5 3.5V8M15.5 3.5V8"/></svg><span>Agenda</span></a>
+  <a href="#comentarios"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h16V16H11l-5 4v-4H4Z"/></svg><span>Comentar</span></a>
+ </nav>
+</header>
+<div class="mast">
+ <nav class="tabs" id="menu" aria-label="Seções">
+  <a href="#hoje" id="t-hoje">Principais do dia</a>
+  <a href="#lupa" id="t-lupa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>Lupa</a>
+  <a href="#apuracao" id="t-apuracao">Apuração própria</a>
+  <a href="#camara" id="t-camara">Câmara</a>
+  <a href="#vereadores" id="t-vereadores">Vereadores</a>
+  <a href="#prefeitura" id="t-prefeitura">Prefeitura</a>
+  <a href="#dinheiro" id="t-dinheiro">Para onde vai o dinheiro</a>
+  <a href="#demandas" id="t-demandas">O que a cidade cobra</a>
+  <a href="#agenda" id="t-agenda">Agenda</a>
+  <a href="#tempo" id="t-tempo">Previsão do tempo</a>
+  <a href="#comentarios" id="t-comentarios">Comentários</a>
+  <a href="#instalar" id="t-instalar">Instale no celular</a>
+ </nav>
+</div>
+<div id="menu-fundo" hidden></div>
+<script>/* menu de tópicos no celular */(()=>{const M=document.querySelector(".mast"),B=document.getElementById("menu-btn"),F=document.getElementById("menu-fundo"),N=document.getElementById("menu");
+const abre=v=>{M.classList.toggle("aberto",v);F.hidden=!v;B.setAttribute("aria-expanded",v);document.documentElement.style.overflow=v?"hidden":"";if(v)N.querySelector("[aria-current=page]")?.focus()};
+B.addEventListener("click",()=>abre(!M.classList.contains("aberto")));F.addEventListener("click",()=>abre(false));
+N.addEventListener("click",e=>{if(e.target.closest("a"))abre(false)});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&M.classList.contains("aberto")){abre(false);B.focus()}});
+matchMedia("(min-width:1000px)").addEventListener("change",()=>abre(false));})();</script>
+<script>/* atalho da aba aberta */(()=>{const A=document.querySelectorAll(".atalhos a"),marca=()=>{let k=location.hash.slice(1).split("/")[0];if(!document.getElementById("t-"+k))k="hoje";for(const a of A)a.hash==="#"+k?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current")};addEventListener("hashchange",marca);marca();
+document.querySelector(".cab .lupa").addEventListener("click",()=>setTimeout(()=>document.querySelector("#lp-form input")?.focus(),60));})();</script>
+<!-- /menu -->
+
+<!-- ============ ABERTURA: CANAL ============ -->
+<aside class="canal band" style="padding-block:0" aria-label="Canal no YouTube"><div class="wrap">
+ <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="2" y="8" width="52" height="40" rx="11" fill="#c4302b"/><path d="M23 19 L38 28 L23 37Z" fill="#fff"/></svg>
+ <p><b>@andredpadua</b> no YouTube</p>
+ <a class="go" href="https://www.youtube.com/@andredpadua" target="_blank" rel="noopener">Assistir</a>
+</div></aside>
+
+<!-- ============ PRINCIPAIS DO DIA ============ -->
+<div id="hoje" class="div">
+ <header class="hero band"><div class="wrap">
+  <div>
+   <p class="kick" id="h-kick">Principais do dia</p>
+   <h1 id="h-head">Principais do dia</h1>
+   <p class="lead" id="h-lead"></p>
+  </div>
+  <div class="fig"><h2>Montes Claros agora</h2><ul class="pautas" id="h-pautas"></ul></div>
+ </div></header>
+ <main>
+  <section class="s band" id="h-noticias"><div class="wrap">
+   <h2 class="sec">As notícias de hoje</h2>
+   <p class="sub" id="h-sub"></p>
+   <div class="chips" id="h-tags" role="group" aria-label="Filtrar por tema"></div>
+   <div class="rank" id="h-list"></div>
+  </div></section>
+  <section class="s band" id="h-apura"><div class="wrap">
+   <h2 class="sec">Da nossa apuração</h2>
+   <p class="sub">A lista completa está em <a href="#apuracao">Apuração própria</a>.</p>
+   <div class="grid" id="h-apuralist"></div>
+  </div></section>
+ </main>
+</div>
+
+<!-- ============ APURAÇÃO PRÓPRIA ============ -->
+<div id="apuracao" class="div" hidden>
+ <header class="hero band"><div class="wrap">
+  <div>
+   <p class="kick">Apuração própria</p>
+   <h1>O que os documentos mostram</h1>
+   <p class="lead" id="a-lead"></p>
+  </div>
+  <div class="fig"><h2>Onde a gente procura</h2><ul class="pautas">
+   <li><a href="https://sapl.montesclaros.mg.leg.br/" target="_blank" rel="noopener"><b>Câmara:</b> projetos, pautas e requerimentos (sistema SAPL)</a></li>
+   <li><a href="https://portal.montesclaros.mg.gov.br/" target="_blank" rel="noopener"><b>Prefeitura:</b> notícias, atos e secretarias</a></li>
+   <li><a href="https://pncp.gov.br/app/editais?q=&amp;orgaos=22678874000135" target="_blank" rel="noopener"><b>Compras:</b> licitações e contratos no Portal Nacional de Contratações Públicas</a></li>
+   <li><a href="https://www.tce.mg.gov.br/" target="_blank" rel="noopener"><b>Fiscalização:</b> Tribunal de Contas (TCE-MG) e Ministério Público (MP-MG)</a></li>
+  </ul></div>
+ </div></header>
+ <main>
+  <section class="s band"><div class="wrap">
+   <h2 class="sec">Apuração própria</h2>
+   <p class="sub" id="a-sub"></p>
+   <div class="chips" id="a-eixos" role="group" aria-label="Filtrar por eixo"></div>
+   <div class="grid" id="a-list"></div>
+   </div></section>
+ </main>
+</div>
+
+<!-- ============ CÂMARA ============ -->
+<div id="camara" class="div" hidden>
+ <header class="hero band"><div class="wrap">
+  <div>
+   <p class="kick">Câmara Municipal de Montes Claros</p>
+   <h1>O que os vereadores decidem</h1>
+   <p class="lead" id="c-lead"></p>
+  </div>
+  <div class="fig"><h2>Projetos que acompanhamos</h2><div class="tally" id="c-tally"></div><p class="src" style="margin:12px 0 0" id="c-quem"></p></div>
+ </div></header>
+ <nav class="secnav" aria-label="Seções da Câmara"><div class="wrap band scroll" style="padding-block:6px">
+  <button type="button" data-go="c-pauta">Projetos em pauta</button><button type="button" data-go="c-votos">Como votaram</button><button type="button" data-aba="vereadores">Os vereadores</button>
+ </div></nav>
+ <main>
+  <section class="s band" id="c-pauta"><div class="wrap">
+   <h2 class="sec">Projetos em pauta</h2>
+   <p class="sub">Projetos que mexem com a vida da cidade, quem propôs e em que pé estão. Dados da Câmara Municipal.</p>
+   <div class="scroll"><table class="stack" id="c-pautatab"></table></div>
+  </div></section>
+  <section class="s band" id="c-votos"><div class="wrap">
+   <h2 class="sec">Como votou cada vereador</h2>
+   <p class="sub" id="c-votossub"></p>
+   <div class="votos" id="c-votlist"></div>
+  </div></section>
+  <section class="s band" id="c-vereadores"><div class="wrap">
+   <h2 class="sec">Os vereadores e as vereadoras</h2>
+   <p class="sub">Partido, função na Câmara, projetos de autoria própria e votos de cada um têm uma aba só para eles.</p>
+   <p style="margin:0"><a class="irpara" href="#vereadores">Ver os perfis</a></p>
+  </div></section>
+ </main>
+</div>
+
+<!-- ============ VEREADORES (aba própria pedida pelo André em 2026-12-22; dados em vereadores.js, gerado por vereadores/gerar.py) ============ -->
+<div id="vereadores" class="div" hidden>
+ <header class="hero band"><div class="wrap">
+  <div>
+   <p class="kick">Câmara Municipal de Montes Claros</p>
+   <h1>Quem são os vereadores e as vereadoras</h1>
+   <p class="lead" id="v-lead"></p>
+  </div>
+  <div class="fig"><h2>Cadeiras por partido</h2><div class="bars" id="v-bancadas"></div></div>
+ </div></header>
+ <main>
+  <section class="s band" id="v-perfis"><div class="wrap">
+   <h2 class="sec">Perfil de cada um</h2>
+   <p class="sub" id="v-sub"></p>
+   <div class="chips" id="v-filtros" role="group" aria-label="Filtrar vereadores"></div>
+   <div class="perfis" id="v-list"></div>
+  </div></section>
+  <section class="s band" id="v-notas"><div class="wrap">
+   <h2 class="sec">Como ler estes dados</h2>
+   <div class="cols" id="v-notaslist"></div>
+  </div></section>
+ </main>
+</div>
+
+<!-- ============ PREFEITURA ============ -->
+<div id="prefeitura" class="div" hidden>
+ <header class="hero band"><div class="wrap">
+  <div>
+   <p class="kick">Prefeitura de Montes Claros</p>
+   <h1>O que a Prefeitura faz, anuncia e disputa</h1>
+   <p class="lead" id="p-lead"></p>
+  </div>
+  <div class="fig"><h2>Quem manda</h2><p id="p-quem" style="margin:0"></p></div>
+ </div></header>
+ <nav class="secnav" aria-label="Seções da Prefeitura"><div class="wrap band scroll" style="padding-block:6px">
+  <button type="button" data-go="p-secs">As secretarias</button><button type="button" data-go="p-atos">Atos e anúncios</button>
+ </div></nav>
+ <main>
+  <section class="s band" id="p-secs"><div class="wrap">
+   <h2 class="sec">As secretarias</h2>
+   <p class="sub" id="p-secsub"></p>
+   <div class="chips" id="p-secnav" role="group" aria-label="Ir para a secretaria"></div>
+   <div class="secs" id="p-seclist"></div>
+  </div></section>
+  <section class="s band" id="p-atos"><div class="wrap">
+   <h2 class="sec">Atos e anúncios</h2>
+   <p class="sub">Do mais recente para o mais antigo.</p>
+   <div class="items" id="p-list"></div>
+  </div></section>
+ </main>
+</div>
+
+<!-- ============ PARA ONDE VAI O DINHEIRO ============ -->
+<div id="dinheiro" class="div" hidden>
+ <header class="hero band"><div class="wrap">
+  <div>
+   <p class="kick">Para onde vai o dinheiro de Montes Claros</p>
+   <h1 id="m-head">Compras e contratos da Prefeitura</h1>
+   <p class="lead" id="m-lead"></p>
+  </div>
+  <div class="fig"><h2>Onde o dinheiro se concentra</h2><div class="bars" id="m-bars"></div><p class="src" style="margin:12px 0 0" id="m-barsrc"></p></div>
+ </div></header>
+ <main>
+  <section class="s band" id="m-kpis"><div class="wrap">
+   <h2 class="sec">Em números</h2>
+   <p class="sub" id="m-kpisub"></p>
+   <div class="kpis" id="m-kpilist"></div>
+  </div></section>
+  <section class="s band" id="m-compras"><div class="wrap">
+   <h2 class="sec">As maiores compras</h2>
+   <p class="sub">Da maior para a menor. “Registro de preço” é um teto: a Prefeitura compra conforme a necessidade e pode gastar menos. Toque no link para ver o edital.</p>
+   <div class="scroll"><table class="stack" id="m-tab"></table></div>
+  </div></section>
+  <section class="s band" id="m-apura"><div class="wrap">
+   <h2 class="sec">Dinheiro público na nossa apuração</h2>
+   <p class="sub">Empréstimos, repasses e gastos que viraram notícia a partir dos documentos.</p>
+   <div class="grid" id="m-apuralist"></div>
+  </div></section>
+ </main>
+</div>
+
+<!-- ============ O QUE A CIDADE COBRA ============ -->
+<div id="demandas" class="div" hidden>
+ <header class="hero band"><div class="wrap">
+  <div>
+   <p class="kick">O que a cidade cobra</p>
+   <h1>Pedidos dos bairros, e as respostas até agora</h1>
+   <p class="lead">O que moradores, comerciantes e usuários de serviços pediram à Câmara ou à Prefeitura, e o que aconteceu depois.</p>
+  </div>
+  <div class="fig"><h2>Quem está cobrando</h2><ul class="pautas" id="d-quem"></ul></div>
+ </div></header>
+ <main>
+  <section class="s band"><div class="wrap">
+   <h2 class="sec">Demandas da população</h2>
+   <p class="sub">Tem uma demanda do seu bairro? Mande para o @andredpadua nas redes.</p>
+   <div class="items" id="d-list"></div>
+  </div></section>
+ </main>
+</div>
+
+<!-- tempo: aba Previsão do tempo (pedida pelo André em 2026-12-22); código e dados na pasta tempo/; não remover -->
+<link rel="stylesheet" href="tempo/tempo.css">
+<div id="tempo" class="div" data-cidade="Montes Claros" hidden></div>
+<script src="tempo/tempo.js" defer></script>
+<!-- /tempo -->
+
+<!-- comentarios: aba Comentários (pedida pelo André em 2026-12-22); código na pasta comentarios/; não remover -->
+<link rel="stylesheet" href="comentarios/comentarios.css">
+<div id="comentarios" class="div" hidden></div>
+<!-- /comentarios -->
+
+<!-- lupa: aba Lupa, pesquisa por assunto em todo o site (pedida pelo André em 2026-12-22); código na pasta lupa/; não remover -->
+<link rel="stylesheet" href="lupa/lupa.css">
+<div id="lupa" class="div" data-site="montes-claros" hidden></div>
+<script src="lupa/lupa.js" defer></script>
+<!-- /lupa -->
+
+<!-- instalar: aba Instale no celular, tutorial para pôr o site como aplicativo no iPhone e no Android (pedida pelo André em 2026-12-22); código na pasta instalar/; não remover -->
+<link rel="stylesheet" href="instalar/instalar.css">
+<div id="instalar" class="div" data-site="montes-claros" hidden></div>
+<script src="instalar/instalar.js" defer></script>
+<!-- /instalar -->
+
+<!-- ============ AGENDA ============ -->
+<div id="agenda" class="div" hidden>
+ <header class="hero band"><div class="wrap">
+  <div>
+   <p class="kick">Agenda de Montes Claros</p>
+   <h1 id="g-head">Próximas datas</h1>
+   <p class="lead">Prazos, audiências públicas e sessões com data marcada. Audiência pública é aberta: qualquer morador pode ir e falar.</p>
+  </div>
+  <div class="fig"><h2>A seguir</h2><ul class="ag" id="g-prox"></ul></div>
+ </div></header>
+ <main>
+  <section class="s band"><div class="wrap">
+   <h2 class="sec">Todas as datas</h2>
+   <ul class="ag" id="g-list"></ul>
+  </div></section>
+ </main>
+</div>
+
+<!-- ============ COMUM ============ -->
+<section class="band" id="arquivo" style="background:var(--alt)"><div class="wrap">
+ <h2 class="sec">Arquivo</h2>
+ <p class="sub">Busque em todas as edições, ou abra uma edição anterior.</p>
+ <label for="q">Buscar no arquivo</label>
+ <input type="search" id="q" placeholder="Ex.: moradia, ônibus, posto de saúde, alagamento">
+ <div class="chips" id="eds" role="group" aria-label="Edições" style="margin-top:18px"></div>
+ <div id="res"></div>
+</div></section>
+
+<section class="band" id="sobre"><div class="wrap">
+ <h2 class="sec">Sobre o observatório</h2>
+ <div class="cols">
+  <div><h3>O que é</h3><p>Um acompanhamento diário e aberto ao público da política de Montes Claros: a Câmara, a Prefeitura, as compras e o dinheiro público, as demandas dos bairros e a agenda da cidade. É o braço local do <a href="https://andredpadua.github.io/observatorio-de-minas-gerais/">Observatório da Política Mineira</a>.</p></div>
+  <div><h3>Como é feito</h3><p>Todas as manhãs, consultamos os sistemas oficiais (Câmara, Prefeitura, Portal Nacional de Contratações Públicas, TCE-MG e MP-MG) e a imprensa local. Os textos são resumidos com auxílio de inteligência artificial, e cada nota traz o link do documento ou da reportagem de origem.</p></div>
+  <div><h3>Opinião separada de fato</h3><p>A linha “Ângulo” e o “Por que importa” são leitura editorial, não parte da notícia. Votos e valores vêm dos registros oficiais; quando um número é cálculo nosso, ele vem marcado. Acusado não é culpado.</p></div>
+  <div><h3>Limites</h3><p>Os resumos podem conter erros. Antes de citar um número ou uma afirmação, confira sempre a fonte original no link indicado. Viu algo errado? Avise o @andredpadua.</p></div>
+ </div>
+</div></section>
+
+<section class="redes band" id="redes" aria-label="Redes sociais"><div class="wrap"><h2>Siga André Pádua</h2><p>Vídeos e análises sobre a política de Montes Claros e de Minas nas redes: @andredpadua</p><ul>
+<li><a href="https://www.youtube.com/@andredpadua" target="_blank" rel="noopener"><b>YouTube</b><span>@andredpadua</span></a></li>
+<li><a href="https://www.instagram.com/andredpadua/" target="_blank" rel="noopener"><b>Instagram</b><span>@andredpadua</span></a></li>
+<li><a href="https://www.tiktok.com/@andredpadua" target="_blank" rel="noopener"><b>TikTok</b><span>@andredpadua</span></a></li>
+<li><a href="https://www.facebook.com/andredpadua" target="_blank" rel="noopener"><b>Facebook</b><span>@andredpadua</span></a></li>
+</ul></div></section>
+<footer class="band"><div class="wrap"><p id="foot">Observatório da Política em Montes Claros · atualizado diariamente.</p><p style="margin-top:8px">Veja também o <a href="https://andredpadua.github.io/observatorio-de-minas-gerais/">Observatório da Política Mineira</a>.</p><p id="contador" style="margin-top:8px"><img src="https://hits.sh/andredpadua.github.io/observatorio-da-politica-em-montes-claros.svg?view=today-total&amp;label=visitas%20hoje%20%2F%20total&amp;color=1d4f4f&amp;labelColor=1f1a17" alt="Contador de visitas" height="20" loading="eager" onerror="this.parentNode.remove()"></p><!-- goatcounter --><script data-goatcounter="https://politicamineira.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><!-- /goatcounter --><!-- google-analytics: medição de visitas por cidade; preservar em toda edição --><p id="aviso-cookies" style="margin-top:8px">Este site usa o Google Analytics, com cookies, para saber quantas pessoas o visitam e de que cidade. Não há publicidade. <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR" target="_blank" rel="noopener">Como o Google usa esses dados</a>.</p><script>
+if (location.hostname === "andredpadua.github.io") {
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  gtag("js", new Date());
+  gtag("config", "G-THMJBFM6HK", { allow_google_signals: false, allow_ad_personalization_signals: false });
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id=G-THMJBFM6HK";
+  document.head.appendChild(s);
+}
+</script><!-- /google-analytics --></div></footer>
+
+<script src="cidade.js"></script>
+<script src="vereadores.js"></script>
+<script>
+/* =====================================================================
+   DADOS. A tarefa diária mexe só nestes objetos.
+   EDICOES: mais recente primeiro (máx. 30). Cada edição: {data, manchete, resumo, itens:[{tag, titulo, resumo, angulo, fonte, url, data, img?, credito?, foco?}]}.
+            tag: "Câmara", "Prefeitura", "Dinheiro público", "Serviços e obras", "Demandas da população" ou outra curta.
+   CIDADE: apuracao, quem, pauta, demandas, prefeitura, agenda. st da pauta: "tram", "vista", "apr", "vetd" (veto derrubado), "arq" (arquivado, rejeitado ou veto mantido).
+   VOTACOES: votações nominais divididas, mais recente primeiro (vazia onde a Câmara não publica o voto individual em dados abertos).
+   COMPRAS: as maiores contratações no PNCP no período COMPRAS_PERIODO; COMPRAS_TOTAL: soma de TODAS as do período, com "areas".
+   PERFIS (aba Vereadores): fica em vereadores.js. Nome, endereços e exemplos da cidade: cidade.js. Datas sempre "AAAA-MM-DD".
+   ===================================================================== */
+const SITE = SITE_CIDADE;
+const EDICOES = [
+ {data: "2026-12-22", manchete: "Montes Claros elege a primeira mulher para presidir a Câmara", resumo: "Maria Helena Lopes (MDB) teve o voto de todos e assume em janeiro. A Câmara também aprovou área para uma fábrica de R$ 18,5 milhões e o Auxílio Estudante.", itens: [
+  {"tag": "Câmara", "titulo": "Maria Helena Lopes será a primeira mulher a presidir a Câmara", "resumo": "A vereadora do MDB foi eleita por unanimidade em 22/12, em chapa única. Soter Magno (PSD) será o vice.", "angulo": "São quatro partidos na Mesa, do PT ao Podemos. O desafio é cobrar a Prefeitura com uma Casa tão unida.", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-de-montes-claros-elege-primeira-mulher-para-presidir-a-casa", "data": "2026-12-22", "img": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-de-montes-claros-elege-primeira-mulher-para-presidir-a-casa/@@images/1982c7e3-db3c-43e0-ad32-1fd78657ae55.jpeg", "credito": "Câmara de Montes Claros"},
+  {"tag": "Dinheiro público", "titulo": "Terreno de 29,5 mil m² vai atrair fábrica de R$ 18,5 milhões", "resumo": "O projeto 212/2026 doa a área à Farmacor. A empresa promete cem empregos.", "angulo": "A cidade entrega patrimônio em troca de emprego. Vale acompanhar se a lei prevê a volta do terreno caso a promessa falhe.", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/investimento-de-r-18-5-milhoes-e-geracao-de-empregos-sao-destaques-da-reuniao-extraordinaria-da-camara", "data": "2026-12-18", "img": "https://www.montesclaros.mg.leg.br/institucional/noticias/investimento-de-r-18-5-milhoes-e-geracao-de-empregos-sao-destaques-da-reuniao-extraordinaria-da-camara/@@images/86e8b31b-473b-4471-9a56-ae908bc491f8.jpeg", "credito": "Câmara de Montes Claros"},
+  {"tag": "Serviços e obras", "titulo": "Auxílio Estudante vai de R$ 60 a R$ 120", "resumo": "O projeto 215 cria faixas de R$ 120, R$ 110, R$ 80 e R$ 60 para material escolar, mais R$ 20 para uniforme.", "angulo": "O dinheiro vai direto para a família, que escolhe onde comprar.", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-aprova-auxilio-para-material-escolar-incentivo-ao-esporte-e-projetos-de-inclusao-social", "data": "2026-12-08"},
+  {"tag": "Dinheiro público", "titulo": "Orçamento de 2027 será de R$ 3,3 bilhões", "resumo": "Saúde fica com R$ 1,235 bilhão, educação com R$ 644 milhões e infraestrutura com R$ 203 milhões.", "angulo": "A saúde leva 37 centavos de cada real (cálculo do observatório): a cidade atende todo o Norte de Minas.", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-aprova-orcamento-de-r-3-3-bilhoes-para-montes-claros-em-2027", "data": "2026-11-24", "img": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-aprova-orcamento-de-r-3-3-bilhoes-para-montes-claros-em-2027/@@images/82b1f538-48e7-464d-b07a-79274a741cf9.jpeg", "credito": "Câmara de Montes Claros"},
+  {"tag": "Demandas da população", "titulo": "Comerciantes do Shopping Popular discutem licitação dos boxes", "resumo": "A audiência de 10/12, pedida por Cláudio Rodrigues (Cidadania), tratou da licitação e da situação de quem já trabalha lá.", "angulo": "A lei exige disputa pelos espaços. Para quem está há anos no local, o medo é perder o ponto.", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-debate-licitacao-e-regularizacao-de-permissionarios-do-shopping-popular", "data": "2026-12-10", "img": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-debate-licitacao-e-regularizacao-de-permissionarios-do-shopping-popular/@@images/7758324d-f37d-4e93-981c-eb7632083248.jpeg", "credito": "Câmara de Montes Claros"},
+  {"tag": "Demandas da população", "titulo": "Fila da casa própria tem 30 mil famílias", "resumo": "A audiência de 4/12 debateu projetos que somam 5 mil casas.", "angulo": "Mesmo com tudo pronto, cinco em cada seis famílias inscritas continuariam na fila (cálculo do observatório).", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/audiencia-debate-andamento-de-projetos-habitacionais", "data": "2026-12-04"}
+ ]}
+];
+
+const CIDADE = {
+ apuracao: {nota: "Documentos da Câmara, compras da Prefeitura no portal nacional e decisões da Justiça.", eixos: ["Câmara","Prefeitura","Dinheiro público","Fiscalização"], semfato: "", itens: [
+  {"eixo": "Dinheiro público", "titulo": "Prefeitura publicou R$ 171 milhões em compras, 90% em saúde", "resumo": "A maior é o atendimento hospitalar complementar pelo SUS, de R$ 109,6 milhões, contratado sem disputa. Também há vários postos de saúde, de cerca de R$ 3 milhões cada.", "porque": "Quase todo o dinheiro das últimas semanas foi para hospital e posto.", "doc": "Compras da Prefeitura no PNCP", "url": "https://pncp.gov.br/app/editais?q=&orgaos=22678874000135", "docs": [], "data": "2026-12-22"},
+  {"eixo": "Câmara", "titulo": "Mototáxi muda de regra por recomendação do Ministério Público", "resumo": "O projeto 211, votado em 18/12, ajusta a lei do serviço a pedido do Ministério Público de Minas Gerais.", "porque": "A mudança afeta quem vive da moto e quem depende dela onde o ônibus demora.", "doc": "Reunião extraordinária de 18/12", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/investimento-de-r-18-5-milhoes-e-geracao-de-empregos-sao-destaques-da-reuniao-extraordinaria-da-camara", "docs": [], "data": "2026-12-18"}
+ ]},
+ quem: "Prefeito: Guilherme Guimarães (União). Presidente da Câmara: Martins Lima Filho (PP) até 31/12; Maria Helena Lopes (MDB) assume em 1º de janeiro.",
+ pauta: [
+  {"projeto": "Orçamento de 2027 (PL 173/2026)", "autor": "Prefeitura", "oque": "Define R$ 3.305.698.140,93 de receita e despesa.", "st": "apr", "situacao": "Aprovado em 24/11", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-aprova-orcamento-de-r-3-3-bilhoes-para-montes-claros-em-2027", "atualizado": "2026-11-24"},
+  {"projeto": "Doação de área à Farmacor (PL 212/2026)", "autor": "Prefeitura", "oque": "Doa 29.556,90 m² para uma fábrica.", "st": "apr", "situacao": "Votado em 18/12", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/investimento-de-r-18-5-milhoes-e-geracao-de-empregos-sao-destaques-da-reuniao-extraordinaria-da-camara", "atualizado": "2026-12-18"},
+  {"projeto": "Mototáxi (PL 211/2026)", "autor": "Prefeitura", "oque": "Ajusta a lei do serviço a uma recomendação do Ministério Público.", "st": "apr", "situacao": "Votado em 18/12", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/investimento-de-r-18-5-milhoes-e-geracao-de-empregos-sao-destaques-da-reuniao-extraordinaria-da-camara", "atualizado": "2026-12-18"},
+  {"projeto": "Plano da Primeira Infância (PL 216/2026)", "autor": "Prefeitura", "oque": "Organiza as ações para crianças pequenas.", "st": "apr", "situacao": "Votado em 18/12", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/investimento-de-r-18-5-milhoes-e-geracao-de-empregos-sao-destaques-da-reuniao-extraordinaria-da-camara", "atualizado": "2026-12-18"},
+  {"projeto": "Auxílio Estudante (PL 215/2026)", "autor": "Prefeitura", "oque": "Paga de R$ 60 a R$ 120 para material escolar, mais R$ 20 para uniforme.", "st": "apr", "situacao": "Aprovado em 8/12", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-aprova-auxilio-para-material-escolar-incentivo-ao-esporte-e-projetos-de-inclusao-social", "atualizado": "2026-12-08"},
+  {"projeto": "Apoio ao esporte (PL 213/2026)", "autor": "Prefeitura", "oque": "Destina R$ 2 milhões ao North Esporte Clube; o apoio total ao esporte chega a R$ 2,2 milhões.", "st": "apr", "situacao": "Aprovado em 8/12", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-aprova-auxilio-para-material-escolar-incentivo-ao-esporte-e-projetos-de-inclusao-social", "atualizado": "2026-12-08"}
+ ],
+ demandas: [
+  {"titulo": "Casa própria", "texto": "São 30 mil famílias inscritas para projetos que somam 5 mil casas.", "quem": "Famílias inscritas", "quando": "2026-12-04", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/audiencia-debate-andamento-de-projetos-habitacionais"},
+  {"titulo": "Boxes do Shopping Popular", "texto": "Os comerciantes querem segurança para continuar no local depois da licitação.", "quem": "Permissionários", "quando": "2026-12-10", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-debate-licitacao-e-regularizacao-de-permissionarios-do-shopping-popular"},
+  {"titulo": "Alagamentos", "texto": "Daniel Dias (PCdoB) pediu um plano de drenagem no requerimento 476/2026.", "quem": "Moradores de áreas que alagam", "quando": "2026-11-24", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/vereadores-cobram-solucoes-para-alagamentos-e-melhorias-no-transporte-publico"},
+  {"titulo": "Tarifa zero e fim da Área Azul", "texto": "Os pedidos foram levados ao plenário em novembro. O da tarifa zero é o requerimento 473.", "quem": "Passageiros e motoristas", "quando": "2026-11-17", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/transporte-e-saude-sao-destaques-na-camara"}
+ ],
+ prefeitura: {nota: "Atos, anúncios e disputas da Prefeitura de Montes Claros, comandada pelo prefeito Guilherme Guimarães (União).", lista: [
+  {"titulo": "Fábrica da Farmacor", "texto": "A Prefeitura propôs doar 29,5 mil m². O investimento prometido é de R$ 18,5 milhões.", "quando": "2026-12-18", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/investimento-de-r-18-5-milhoes-e-geracao-de-empregos-sao-destaques-da-reuniao-extraordinaria-da-camara"},
+  {"titulo": "Auxílio para material escolar", "texto": "As famílias recebem de R$ 60 a R$ 120, mais R$ 20 para uniforme.", "quando": "2026-12-08", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-aprova-auxilio-para-material-escolar-incentivo-ao-esporte-e-projetos-de-inclusao-social"},
+  {"titulo": "Novos postos de saúde", "texto": "Várias licitações, de cerca de R$ 3 milhões cada, foram publicadas em novembro e dezembro.", "quando": "2026-12-22", "fonte": "PNCP", "url": "https://pncp.gov.br/app/editais?q=&orgaos=22678874000135"}
+ ]},
+ agenda: [
+  {"data": "2026-12-28", "rotulo": "28 dez 2026", "evento": "Fim do prazo das propostas para a praça do bairro Novo Jaraguá.", "fonte": "PNCP", "url": "https://pncp.gov.br/app/editais?q=&orgaos=22678874000135"},
+  {"data": "2027-01-01", "rotulo": "1 jan 2027", "evento": "Maria Helena Lopes (MDB) assume a presidência da Câmara.", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-de-montes-claros-elege-primeira-mulher-para-presidir-a-casa"}
+ ]
+};
+
+const VOTACOES = [];
+
+const COMPRAS_PERIODO = {de: "2026-11-02", ate: "2026-12-22"};
+const COMPRAS_TOTAL = {"valor": 170722878, "n": 76, "semValor": 19, "diretas": 35, "valorDiretas": 126275816, "areas": {"Saúde": 153955600, "Obras": 12975106, "Administração": 1562060, "Cultura, esporte e turismo": 1506721, "Água e esgoto": 458949, "Assistência social": 205827, "Limpeza urbana": 58616}, "nota": ""};
+const COMPRAS = [
+  {"oque": "Atendimento hospitalar complementar pelo SUS", "area": "Saúde", "mod": "Inexigibilidade (sem disputa)", "valor": 109559572, "data": "2026-11-04", "url": "https://pncp.gov.br/app/editais/22678874000135/2026/467", "obs": "Contratada: Fundação Educacional Alto Médio São Francisco."},
+  {"oque": "Praça no bairro Novo Jaraguá/Clarice Athayde", "area": "Obras", "mod": "Concorrência", "valor": 7623959, "data": "2026-12-04", "url": "https://pncp.gov.br/app/editais/22678874000135/2026/513", "obs": "Propostas até 28/12."},
+  {"oque": "Posto de saúde Tiradentes/Tancredo Neves", "area": "Saúde", "mod": "Concorrência", "valor": 3522590, "data": "2026-12-03", "url": "https://pncp.gov.br/app/editais/22678874000135/2026/510"},
+  {"oque": "Posto de saúde do Residencial Sul", "area": "Saúde", "mod": "Concorrência", "valor": 3136332, "data": "2026-11-17", "url": "https://pncp.gov.br/app/editais/22678874000135/2026/488"},
+  {"oque": "Posto de saúde do Jardim Olímpico", "area": "Saúde", "mod": "Concorrência", "valor": 3010417, "data": "2026-11-17", "url": "https://pncp.gov.br/app/editais/22678874000135/2026/489"},
+  {"oque": "Posto de saúde do Alice Maia", "area": "Saúde", "mod": "Concorrência", "valor": 3002838, "data": "2026-11-13", "url": "https://pncp.gov.br/app/editais/22678874000135/2026/482"},
+  {"oque": "Posto de saúde do Jardim Brasil", "area": "Saúde", "mod": "Concorrência", "valor": 2988484, "data": "2026-11-17", "url": "https://pncp.gov.br/app/editais/22678874000135/2026/485"},
+  {"oque": "Posto de saúde Carmelo, na Vila Ipiranga", "area": "Saúde", "mod": "Concorrência", "valor": 2948531, "data": "2026-11-13", "url": "https://pncp.gov.br/app/editais/22678874000135/2026/484"},
+  {"oque": "Posto de saúde do São José", "area": "Saúde", "mod": "Concorrência", "valor": 2888471, "data": "2026-11-18", "url": "https://pncp.gov.br/app/editais/22678874000135/2026/492"},
+  {"oque": "Posto de saúde do Ibituruna", "area": "Saúde", "mod": "Concorrência", "valor": 2866073, "data": "2026-11-13", "url": "https://pncp.gov.br/app/editais/22678874000135/2026/481"},
+  {"oque": "Posto de saúde do Alcides Rabelo", "area": "Saúde", "mod": "Concorrência", "valor": 2840723, "data": "2026-11-13", "url": "https://pncp.gov.br/app/editais/22678874000135/2026/483"},
+  {"oque": "Fim da reforma do antigo Restaurante Popular", "area": "Saúde", "mod": "Concorrência", "valor": 2727099, "data": "2026-11-09", "url": "https://pncp.gov.br/app/editais/22678874000135/2026/474"},
+  {"oque": "Asfalto na estrada de Santa Rosa de Lima", "area": "Obras", "mod": "Concorrência", "valor": 2222533, "data": "2026-12-21", "url": "https://pncp.gov.br/app/editais/22678874000135/2027/14", "obs": "Propostas até 11/1/2027."}
+ ];
+
+const SECRETARIAS_FONTE = {"txt": "Lista das pastas no", "doc": "site da Prefeitura", "url": "https://portal.montesclaros.mg.gov.br/secretarias"};
+const SECRETARIAS = [
+  {"k": "saude", "nome": "Saúde", "oque": "Postos, hospital, especialistas e convênios do SUS.", "titular": "", "areas": ["Saúde"], "notas": [{"titulo": "Postos em construção", "texto": "São vários, de cerca de R$ 3 milhões cada.", "quando": "2026-12-22", "fonte": "PNCP", "url": "https://pncp.gov.br/app/editais?q=&orgaos=22678874000135"}, {"titulo": "R$ 1,235 bilhão em 2027", "texto": "É a maior fatia do orçamento.", "quando": "2026-11-24", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-aprova-orcamento-de-r-3-3-bilhoes-para-montes-claros-em-2027"}]},
+  {"k": "educacao", "nome": "Educação", "oque": "Escolas e creches municipais.", "titular": "", "areas": ["Educação"], "notas": [{"titulo": "Auxílio Estudante", "texto": "De R$ 60 a R$ 120 por aluno.", "quando": "2026-12-08", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-aprova-auxilio-para-material-escolar-incentivo-ao-esporte-e-projetos-de-inclusao-social"}]},
+  {"k": "infra", "nome": "Infraestrutura e Planejamento Urbano", "oque": "Obras, asfalto e drenagem.", "titular": "", "areas": ["Obras"], "notas": [{"titulo": "Plano de drenagem", "texto": "Cobrado pelos vereadores depois dos alagamentos.", "quando": "2026-11-24", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/vereadores-cobram-solucoes-para-alagamentos-e-melhorias-no-transporte-publico"}]},
+  {"k": "servicos", "nome": "Serviços Urbanos", "oque": "Limpeza, iluminação e manutenção de praças.", "titular": "", "areas": ["Limpeza urbana"], "notas": []},
+  {"k": "economia", "nome": "Aceleração Econômica", "oque": "Atração de empresas e apoio ao comércio.", "titular": "", "areas": [], "notas": [{"titulo": "Área para a Farmacor", "texto": "Cem empregos prometidos.", "quando": "2026-12-18", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/investimento-de-r-18-5-milhoes-e-geracao-de-empregos-sao-destaques-da-reuniao-extraordinaria-da-camara"}]},
+  {"k": "social", "nome": "Desenvolvimento Social", "oque": "Assistência às famílias e habitação.", "titular": "", "areas": ["Assistência social"], "notas": [{"titulo": "30 mil famílias esperam casa", "texto": "O tema foi discutido em audiência pública.", "quando": "2026-12-04", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/audiencia-debate-andamento-de-projetos-habitacionais"}]},
+  {"k": "esporte", "nome": "Esporte, Lazer e Juventude", "oque": "Quadras, campeonatos e apoio a equipes.", "titular": "", "areas": ["Cultura, esporte e turismo"], "notas": [{"titulo": "R$ 2,2 milhões para o esporte", "texto": "Quase tudo vai para o North.", "quando": "2026-12-08", "fonte": "Câmara de Montes Claros", "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-aprova-auxilio-para-material-escolar-incentivo-ao-esporte-e-projetos-de-inclusao-social"}]},
+  {"k": "cultura", "nome": "Cultura e Turismo", "oque": "Festas, patrimônio e turismo.", "titular": "", "areas": ["Cultura, esporte e turismo"], "notas": []},
+  {"k": "defesa", "nome": "Defesa Civil", "oque": "Prevenção e resposta a chuvas e outros desastres.", "titular": "", "areas": [], "notas": []},
+  {"k": "seguranca", "nome": "Segurança Integrada", "oque": "Guarda Municipal e apoio às polícias.", "titular": "", "areas": ["Segurança"], "notas": []},
+  {"k": "ambiente", "nome": "Ambiente e Bem-Estar Animal", "oque": "Parques, licenças e cuidado com animais.", "titular": "", "areas": ["Meio ambiente"], "notas": []},
+  {"k": "financas", "nome": "Finanças", "oque": "Impostos e contas da cidade.", "titular": "", "areas": [], "notas": []},
+  {"k": "planejamento", "nome": "Planejamento, Orçamento e Tecnologia", "oque": "Prepara o orçamento e cuida dos sistemas.", "titular": "", "areas": [], "notas": []},
+  {"k": "administracao", "nome": "Administração", "oque": "Servidores e compras.", "titular": "", "areas": ["Administração"], "notas": []},
+  {"k": "agricultura", "nome": "Agricultura", "oque": "Apoio ao produtor e estradas rurais.", "titular": "", "areas": [], "notas": []},
+  {"k": "governo", "nome": "Governo e Relações Institucionais", "oque": "Articulação com a Câmara e com outros governos.", "titular": "", "areas": [], "notas": []}
+ ];
+
+const VIDEOS = [
+  {"id": "NGfdTNyapaI", "titulo": "A desindustrialização de Minas Gerais", "porque": "Montes Claros usa terreno público para atrair fábrica; o vídeo explica por que Minas perdeu indústria."},
+  {"id": "P16mS-pBg5g", "titulo": "208 bilhões: o que Cleitinho vai encontrar na mesa", "porque": "A crise do estado chega às prefeituras pelos repasses de ICMS e IPVA e pelo dinheiro da saúde."}
+ ];
+
+{
+ const $ = id => document.getElementById(id);
+ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ const dia = s => { const [y,m,d] = String(s).split("-").map(Number); return new Date(y, (m||1)-1, d||1); };
+ const longa = s => dia(s).toLocaleDateString("pt-BR", {weekday:"long", day:"numeric", month:"long", year:"numeric"});
+ const curta = s => /^\d{4}-\d{2}-\d{2}$/.test(s) ? dia(s).toLocaleDateString("pt-BR", {day:"2-digit", month:"2-digit", year:"2-digit"}) : String(s);
+ const url = u => /^https?:\/\//.test(u||"") ? u : "";
+ const a = (u, t) => url(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t);
+ const src = (f, u) => f ? `<span class="src">Fonte: ${a(u, f)}</span>` : "";
+ const reais = v => v >= 1e9 ? "R$ " + (v/1e9).toLocaleString("pt-BR", {maximumFractionDigits:2}) + " bi" : v >= 1e6 ? "R$ " + (v/1e6).toLocaleString("pt-BR", {maximumFractionDigits:1}) + " mi" : "R$ " + Math.round(v).toLocaleString("pt-BR");
+ const hoje = new Date(); hoje.setHours(0,0,0,0);
+ const fim = s => { const p = String(s).split("-").map(Number); return p.length===3 ? new Date(p[0],p[1]-1,p[2]) : p.length===2 ? new Date(p[0],p[1],0) : new Date(p[0],11,31); };
+ const foto = i => url(i.img) ? `<figure class="foto${i.foco === "inteira" ? " inteira" : ""}"${/^\d+%$/.test(i.foco) ? ` style="--foco:${i.foco}"` : ""}><img src="${esc(i.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="const a=this.closest('article');a&&a.classList.remove('com-foto');this.parentNode.remove()"><figcaption>Foto: ${esc(i.credito || "reprodução de " + i.fonte)}</figcaption></figure>` : "";
+ const ABAS = ["hoje","lupa","apuracao","camara","vereadores","prefeitura","dinheiro","demandas","agenda","tempo","comentarios","instalar"];
+ const INICIO = "hoje"; /* aba que abre quando o link não tem # */
+ let ed = 0, tag = "Todas", eixo = "Todos";
+
+ /* ---------- principais do dia ---------- */
+ function principais(){
+  const E = EDICOES[ed];
+  $("h-kick").textContent = "Principais do dia · " + (ed ? "edição de " : "edição de hoje, ") + longa(E.data);
+  $("h-head").textContent = E.manchete;
+  $("h-lead").textContent = E.resumo;
+  const tags = [...new Set(E.itens.map(i => i.tag))];
+  if (tag !== "Todas" && !tags.includes(tag)) tag = "Todas";
+  $("h-sub").textContent = ed ? "Você está vendo uma edição anterior. Volte à mais recente no Arquivo." : "";
+  $("h-tags").innerHTML = ["Todas", ...tags].map(t => `<button type="button" class="chip" data-t="${esc(t)}" aria-pressed="${t===tag}">${esc(t)}</button>`).join("");
+  $("h-list").innerHTML = E.itens.filter(i => tag==="Todas" || i.tag===tag).map(i => `<article class="${url(i.img) ? "com-foto" : ""}">
+   ${foto(i)}
+   <span class="tag">${esc(i.tag)}</span>
+   <h3>${a(i.url, i.titulo)}</h3>
+   <p>${esc(i.resumo)}</p>
+   <span class="src">${esc(i.fonte)} · ${esc(curta(i.data))}</span>
+   ${i.angulo ? `<p class="ang">Ângulo: ${esc(i.angulo)}</p>` : ""}
+  </article>`).join("");
+  $("h-apuralist").innerHTML = apuraCards(CIDADE.apuracao.itens.slice(0, 3));
+  const P = CIDADE.pauta, tram = P.filter(x => ["tram","vista"].includes(x.st)).length;
+  const prox = CIDADE.agenda.filter(x => fim(x.data) >= hoje).sort((x, y) => fim(x.data) - fim(y.data))[0];
+  const tot = COMPRAS_TOTAL.valor;
+  $("h-pautas").innerHTML = [
+   ["apuracao", "Apuração própria", CIDADE.apuracao.itens[0]?.titulo],
+   ["camara", "Câmara", tram ? `${tram} projeto${tram===1?"":"s"} acompanhado${tram===1?"":"s"} ainda sem decisão` : P[0]?.oque],
+   ["dinheiro", "Dinheiro", `${reais(tot)} em compras abertas pela Prefeitura desde ${curta(COMPRAS_PERIODO.de)}`],
+   ["demandas", "A cidade cobra", CIDADE.demandas[0]?.titulo],
+   ["agenda", "Próxima data", prox ? `${prox.rotulo}: ${prox.evento}` : "nenhuma data marcada"]
+  ].filter(x => x[2]).map(([k, n, t]) => `<li><a href="#${k}"><b>${esc(n)}:</b> ${esc(t)}</a></li>`).join("");
+ }
+
+ /* ---------- apuração própria ---------- */
+ const apuraCards = L => L.map(i => `<article class="apura">
+   <span class="selo">Apuração do Observatório</span>
+   <span class="tag">${esc(i.eixo)}</span>
+   <h3>${a(i.url, i.titulo)}</h3>
+   <p>${esc(i.resumo)}</p>
+   <span class="src">${esc(curta(i.data))} · Documento: ${a(i.url, i.doc)}</span>
+   ${(i.docs || []).length ? `<p class="docs">Veja também: ${i.docs.map(d => a(d.url, d.doc)).join(" · ")}</p>` : ""}
+   ${i.porque ? `<p class="ang">Por que importa: ${esc(i.porque)}</p>` : ""}
+  </article>`).join("");
+ function apuracao(){
+  const A = CIDADE.apuracao;
+  const eixos = A.eixos.filter(e => A.itens.some(i => i.eixo === e));
+  if (eixo !== "Todos" && !eixos.includes(eixo)) eixo = "Todos";
+  $("a-lead").textContent = `${A.itens.length} notícias a partir de documentos oficiais.`;
+  $("a-sub").textContent = A.nota;
+  $("a-eixos").innerHTML = ["Todos", ...eixos].map(t => `<button type="button" class="chip" data-t="${esc(t)}" aria-pressed="${t===eixo}">${esc(t)}</button>`).join("");
+  $("a-list").innerHTML = apuraCards(A.itens.filter(i => eixo === "Todos" || i.eixo === eixo));
+  $("m-apuralist").innerHTML = apuraCards(A.itens.filter(i => i.eixo === "Dinheiro público")) || `<p class="src">Nenhuma apuração sobre dinheiro público nesta semana.</p>`;
+ }
+
+ /* ---------- câmara ---------- */
+ const LST = {tram:"Em tramitação", vista:"Pedido de vista", apr:"Aprovado", vetd:"Veto derrubado", arq:"Arquivado"};
+ const VCL = {"Sim":"v-sim", "Não":"v-nao"};
+ function camara(){
+  const L = CIDADE, P = L.pauta;
+  $("c-lead").textContent = VOTACOES.length ? `Os projetos que mexem com a cidade e, voto a voto, como cada vereador se posicionou nas decisões divididas.` : `Os projetos que mexem com a cidade, quem propôs e o que a Câmara decidiu.`;
+  $("c-votos").hidden = !VOTACOES.length; document.querySelector("[data-go=c-votos]").hidden = !VOTACOES.length;
+  $("c-tally").innerHTML = Object.keys(LST).map(k => [k, P.filter(x => x.st === k).length]).filter(x => x[1]).map(([k, v]) => `<span>${v} · ${esc(LST[k].toLowerCase())}</span>`).join("");
+  $("c-quem").textContent = L.quem;
+  $("c-pautatab").innerHTML = `<thead><tr><th>Projeto</th><th>Autor</th><th>O que muda</th><th>Situação</th><th>Fonte</th></tr></thead><tbody>` + P.map(x => `<tr><td><b>${esc(x.projeto)}</b></td><td>${esc(x.autor)}</td><td>${esc(x.oque)}</td><td><span class="st ${x.st}">${esc(LST[x.st])}</span> ${esc(x.situacao)}</td><td>${a(x.url, x.fonte)}<br><span class="src">atualizado em ${esc(curta(x.atualizado))}</span></td></tr>`).join("") + `</tbody>`;
+  $("c-votossub").textContent = `As ${VOTACOES.length} votações nominais mais recentes em que os vereadores se dividiram. Em veto, votar “Sim” é manter a decisão ${SITE.prefeito}; para derrubar são precisos ${SITE.derruba} votos. O presidente da Câmara normalmente não vota. Fonte: sistema da Câmara (SAPL).`;
+  $("c-votlist").innerHTML = VOTACOES.map(v => {
+   const g = {}; for (const [n, x] of Object.entries(v.votos)) (g[x] ||= []).push(n);
+   const lado = x => !v.prefeitura ? "" : x === v.prefeitura ? "com a Prefeitura" : (x === "Sim" || x === "Não") ? "contra a Prefeitura" : "";
+   return `<article class="voto">
+    <span class="tag">${esc(v.tipo)} · ${esc(curta(v.data))}</span>
+    <h3>${a(v.url, v.titulo)}</h3>
+    <p>${esc(v.oque)}</p>
+    <p class="placar"><b>${esc(v.resultado)}</b> · ${esc(v.placar)}</p>
+    ${["Sim","Não","Abstenção","Não votou"].filter(x => g[x]).map(x => `<p class="lado"><span class="${VCL[x]||""}">${esc(x)}</span>${lado(x) ? ` <small>(${lado(x)})</small>` : ""}: ${esc(g[x].join(", "))}</p>`).join("")}
+   </article>`;
+  }).join("");
+ }
+
+ /* ---------- vereadores ---------- */
+ let filtroVer = "Todos";
+ /* aqui quase tudo passa por unanimidade: a barra usa todos os projetos da Prefeitura e os vetos do prefeito, não só as votações divididas */
+ const conta = id => { let c = 0, t = 0; for (const v of PERFIS.votacoes) { if (!v.pref && !v.veto) continue; const x = v.v[id]; if (x === "S" || x === "N") { t++; if (x === "S") c++; } } return [c, t]; };
+ const pl = (n, um, mais) => `${n} ${n === 1 ? um : mais}`;
+ const SIT = {lei: "apr", and: "tram", fora: "ini"};
+ const dobra = (t, corpo) => corpo ? `<details><summary>${esc(t)}</summary>${corpo}</details>` : "";
+ const linhaVoto = v => `<li>${a(PERFIS.materia + v.id, v.t)}<small>${esc(v.r)} · ${esc(curta(v.d))} · ${esc(v.res)}, ${esc(v.pl)}</small></li>`;
+ const grupos = L => L.filter(g => g[1].length).map(([t, x, c]) => `<h4${c ? ` class="${c}"` : ""}>${esc(t)} (${x.length})</h4><ul class="lst">${x.map(linhaVoto).join("")}</ul>`).join("");
+ function perfil(p){
+  const voto = (x, veto) => PERFIS.votacoes.filter(v => v.veto === veto && v.v[p.id] === x);
+  const S = voto("S", false), N = voto("N", false), A = voto("A", false), X = voto("X", false);
+  const VS = voto("S", true), VN = voto("N", true), VA = voto("A", true), VX = voto("X", true);
+  const meus = p.autor.map(i => ({...PERFIS.projetos[i], id: i})), leis = meus.filter(x => x.s === "lei").length;
+  const [c, t] = conta(p.id), o = p.outras;
+  const func = [p.mesa && `<b>${esc(p.mesa)}</b> da Câmara${p.ativo ? "" : ", segundo a lista oficial"}`, p.mesaNova && `A partir de ${esc(curta(PERFIS.mesaNova))}: <b>${esc(p.mesaNova)}</b> da Câmara`, ...p.comissoes.map(([k, n]) => `${esc(k)}: ${esc(n)}`)].filter(Boolean);
+  const outras = [o.eme && pl(o.eme, "emenda", "emendas"), o.ind && pl(o.ind, "indicação", "indicações"), o.req && pl(o.req, "requerimento", "requerimentos"), o.moc && pl(o.moc, "moção", "moções")].filter(Boolean);
+  const vazio = !meus.length && !S.length && !N.length;
+  return `<article class="perfil" id="ver-${p.id}">
+   <div class="topo">
+    ${p.foto ? `<img src="${esc(p.foto)}" alt="Foto de ${esc(p.nome)}" width="112" height="140" loading="lazy">` : `<span class="semfoto"></span>`}
+    <div><h3>${a(p.url, p.nome)}</h3>${p.completo !== p.nome ? `<p class="src">${esc(p.completo)}</p>` : ""}
+     <p class="partido">${esc(p.partido)}${p.partidoNome.toLowerCase() !== p.partido.toLowerCase() ? ` <span class="src">${esc(p.partidoNome)}</span>` : ""}</p>
+     <div class="selos">${p.mesa && p.ativo ? `<span class="st mesa">${esc(p.mesa)}</span>` : ""}${p.suplente ? `<span class="st ini">Suplente em exercício desde ${esc(curta(p.desde))}</span>` : ""}${p.estado ? `<span class="st pend">${esc(p.estado)}</span>` : ""}</div>
+    </div>
+   </div>
+   ${p.bio ? `<p>${esc(p.bio)}</p>` : ""}
+   ${func.length || p.comissoes.length || PERFIS.materia ? `<div class="func"><h4>Função na Câmara</h4>${func.length ? `<ul>${func.map(x => `<li>${x}</li>`).join("")}</ul>` : `<p class="src">Sem cargo na Mesa Diretora nem em comissão.</p>`}</div>` : ""}
+   ${!PERFIS.materia ? "" : vazio ? `<p class="src">Sem projetos registrados neste mandato.</p>` : `<dl class="nums">
+    ${PERFIS.votacoes.length ? `<div><dt>${S.length === 1 ? "voto" : "votos"} a favor de projetos</dt><dd class="v-sim">${S.length}</dd></div>
+    <div><dt>${N.length === 1 ? "voto" : "votos"} contra projetos</dt><dd class="v-nao">${N.length}</dd></div>` : ""}
+    <div><dt>${meus.length === 1 ? "projeto próprio" : "projetos próprios"}${meus.length ? `, ${leis === 1 ? "1 virou lei" : leis + " viraram lei"}` : ""}</dt><dd>${meus.length}</dd></div>
+   </dl>`}
+   ${t ? `<div><p class="src" style="margin:0">Com a Prefeitura em <b>${c} de ${t}</b> votações de projetos e vetos ${SITE.prefeito}</p><i class="albar"><i style="width:${(c/t*100).toFixed(0)}%"></i></i></div>` : ""}
+   <div>
+   ${dobra(`Projetos de lei de autoria própria (${meus.length})`, meus.length && `<ul class="lst">${meus.map(x => `<li>${a(PERFIS.materia + x.id, x.t)}<small>${esc(x.r)} · ${esc(curta(x.d))}${x.n > 1 ? ` · com mais ${pl(x.n - 1, "vereador", "vereadores")}` : ""}</small><span class="st ${SIT[x.s]}">${x.lei ? a(x.lei, x.st) : esc(x.st)}</span></li>`).join("")}</ul>${outras.length ? `<p class="src">Também apresentou, só ou em conjunto: ${esc(outras.join(", "))}.</p>` : ""}`)}
+   ${dobra(`Como votou nos projetos de lei (${S.length + N.length + A.length})`, grupos([["Votou contra", N, "v-nao"], ["Absteve-se", A], ["Votou a favor", S, "v-sim"], ["Não votou", X]]))}
+   ${dobra(`Como votou nos vetos ${SITE.prefeito} (${VS.length + VN.length + VA.length})`, grupos([["Votou para derrubar o veto", VN], ["Votou para manter o veto", VS], ["Absteve-se", VA], ["Não votou", VX]]))}
+   </div>
+  </article>`;
+ }
+ function vereadores(){
+  if (typeof PERFIS === "undefined") { $("v-lead").textContent = "Os perfis não carregaram. Atualize a página para tentar de novo."; $("v-notas").hidden = true; return; }
+  const T = PERFIS.perfis, E = T.filter(p => p.ativo), q = {};
+  for (const p of E) q[p.partido] = (q[p.partido] || 0) + 1;
+  const B = Object.entries(q).sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0]));
+  const nomes = L => L.length > 1 ? L.slice(0, -1).join(", ") + " e " + L.at(-1) : L[0] || "";
+  const fora = T.filter(p => !p.ativo), M = E.filter(p => p.sexo === "F").length, proj = PERFIS.votacoes.filter(v => !v.veto).length;
+  $("v-lead").textContent = `São ${E.length} no exercício do mandato${PERFIS.temSexo ? `, ${M} mulheres e ${E.length - M} homens` : ""}. Veja ${PERFIS.votacoes.length ? "o partido, a função na Câmara, os projetos de lei que cada um propôs e como votou" : PERFIS.materia ? "o partido, a função na Câmara e os projetos de lei que cada um propôs" : "o partido e a função na Câmara"}.`;
+  $("v-bancadas").innerHTML = B.map(([k, n], i) => `<div class="bar wide"><span>${esc(k)}</span><i class="${i ? "" : "hi"}" style="width:${(n / B[0][1] * 100).toFixed(0)}%"></i><span>${n}</span></div>`).join("");
+  $("v-sub").textContent = `${PERFIS.materia ? "Toque nos títulos com + para abrir as listas." : ""}${fora.length ? ` ${nomes(fora.map(p => p.nome))}, ${fora.length > 1 ? "eleitos em 2024, estão fora do exercício e aparecem" : "do quadro eleito em 2024, está fora do exercício e aparece"} no fim.` : ""} Mandato de 2025 a 2028. Dados de ${longa(PERFIS.atualizado)}.`;
+  const FL = ["Todos", "Mesa Diretora", ...B.map(x => x[0])]; if (!FL.includes(filtroVer)) filtroVer = "Todos";
+  $("v-filtros").innerHTML = FL.map(f => `<button type="button" class="chip" data-f="${esc(f)}" aria-pressed="${f === filtroVer}">${esc(f)}</button>`).join("");
+  $("v-list").innerHTML = [...E, ...fora].filter(p => filtroVer === "Todos" || (filtroVer === "Mesa Diretora" ? p.mesa : p.partido === filtroVer)).map(perfil).join("");
+  $("v-notaslist").innerHTML = [
+   PERFIS.votacoes.length && ["Quais votos entram", `As ${proj} votações nominais de projetos de lei e as ${PERFIS.votacoes.length - proj} de vetos realizadas desde 2025. Quando houve dois turnos, vale o último. Votações simbólicas, em que ninguém registra o voto, ficam fora.`],
+   PERFIS.votacoes.length && ["Quem não votou", `O presidente da Câmara normalmente não vota. Quem estava ausente fica sem registro naquela votação, e isso não conta como voto contra.`],
+   PERFIS.materia && ["Autoria própria", `Entram projetos de lei, de lei complementar e de emenda à Lei Orgânica assinados pelo vereador, sozinho ou com outros.`],
+   PERFIS.votacoes.length && ["Com a Prefeitura", `Compara o voto de cada um com a posição ${SITE.prefeito} nos projetos enviados pela Prefeitura e nos vetos. Votar “sim” ao projeto ou ao veto conta como voto com a Prefeitura.`],
+   PERFIS.votacoes.length && ["Votações divididas", `As decisões em que os vereadores discordaram entre si estão na <a href="#camara">aba Câmara</a>, com o voto de cada um.`],
+   !PERFIS.votacoes.length && ["Votos", SITE.votos],
+   ["Fontes", `${a(PERFIS.fonteUrl, PERFIS.fonte)}.${T.some(p => p.foto) ? ` Fotos: Câmara Municipal ${SITE.de}.` : ""}${PERFIS.mesaNovaFonte ? ` Mesa Diretora de ${PERFIS.mesaNova.slice(0, 4)}: ${a(PERFIS.mesaNovaFonte, "notícia da eleição")}.` : ""}${SITE.fontesVer || ""}`]
+  ].filter(Boolean).map(([t, x]) => `<div><h3>${t}</h3><p>${x}</p></div>`).join("");
+ }
+
+ /* ---------- prefeitura, demandas, agenda ---------- */
+ const cards = (L, head) => L.map(x => `<div>${head ? `<span class="when">${esc(head(x))}</span>` : ""}<h3>${esc(x.titulo)}</h3><p>${esc(x.texto)}</p>${src(x.fonte, x.url)}</div>`).join("");
+ const agenda = L => [...L].sort((x, y) => {
+   const px = fim(x.data) < hoje, py = fim(y.data) < hoje;
+   return px !== py ? (px ? 1 : -1) : (px ? fim(y.data) - fim(x.data) : fim(x.data) - fim(y.data));
+  }).map(x => `<li class="${fim(x.data) < hoje ? "past" : ""}"><span class="d">${esc(x.rotulo)}${fim(x.data) < hoje ? "<small>já passou</small>" : ""}</span><div><p>${esc(x.evento)}</p>${src(x.fonte, x.url)}</div></li>`).join("");
+ function cidade(){
+  const L = CIDADE;
+  $("p-lead").textContent = L.prefeitura.nota;
+  $("p-quem").textContent = L.quem;
+  $("p-list").innerHTML = cards([...L.prefeitura.lista].sort((x, y) => dia(y.quando) - dia(x.quando)), x => curta(x.quando));
+  $("d-list").innerHTML = cards([...L.demandas].sort((x, y) => dia(y.quando) - dia(x.quando)), x => `${x.quem} · ${curta(x.quando)}`);
+  $("d-quem").innerHTML = L.demandas.map(x => `<li><b>${esc(x.quem)}:</b> ${esc(x.titulo)}</li>`).join("");
+  const fut = L.agenda.filter(x => fim(x.data) >= hoje);
+  $("g-head").textContent = fut.length ? `${fut.length} data${fut.length===1?"":"s"} marcada${fut.length===1?"":"s"}` : "Nenhuma data marcada";
+  $("g-prox").innerHTML = agenda(fut.slice(0, 3));
+  $("g-list").innerHTML = agenda(L.agenda);
+ }
+
+ /* ---------- secretarias ---------- */
+ function secretarias(){
+  const F = SECRETARIAS_FONTE;
+  $("p-secsub").innerHTML = `O que cada secretaria faz e o que está acontecendo nela.${F.url ? ` ${F.txt} ${a(F.url, F.doc)}.` : ""}`;
+  $("p-secnav").innerHTML = SECRETARIAS.map(x => `<button type="button" class="chip" data-go="sec-${esc(x.k)}">${esc(x.nome)}</button>`).join("");
+  $("p-seclist").innerHTML = SECRETARIAS.map(x => {
+   const C = COMPRAS.filter(c => (x.areas || []).includes(c.area)), v = C.reduce((t, c) => t + c.valor, 0);
+   const N = [...(x.notas || [])].sort((p, q) => dia(q.quando) - dia(p.quando));
+   return `<article class="secr" id="sec-${esc(x.k)}">
+    <span class="tag">${/^(Gabinete|Procuradoria|Controladoria)/.test(x.nome) ? "Órgão da Prefeitura" : "Secretaria Municipal"}</span>
+    <h3>${esc(x.nome)}</h3>
+    <p>${esc(x.oque)}</p>
+    ${x.titular ? `<p class="src">Titular: <b>${esc(x.titular)}</b></p>` : ""}
+    ${C.length ? `<p class="secc"><a href="#dinheiro">${C.length} das maiores compras na área (${esc(x.areas.join(", ").toLowerCase())}) desde ${esc(curta(COMPRAS_PERIODO.de))}, até ${reais(v)} →</a></p>` : ""}
+    ${N.length ? `<ul class="secn">${N.map(n => `<li><span class="when">${esc(curta(n.quando))}</span> <b>${a(n.url, n.titulo)}</b><br>${esc(n.texto)} ${src(n.fonte, n.url)}</li>`).join("")}</ul>` : `<p class="src secv">Nenhum fato recente acompanhado por aqui. Sabe de algo? Mande para o @andredpadua.</p>`}
+   </article>`;
+  }).join("");
+ }
+
+ /* ---------- dinheiro ---------- */
+ function dinheiro(){
+  const C = [...COMPRAS].sort((x, y) => y.valor - x.valor), T = COMPRAS_TOTAL, tot = T.valor;
+  const per = `de ${curta(COMPRAS_PERIODO.de)} a ${curta(COMPRAS_PERIODO.ate)}`;
+  const AR = Object.entries(T.areas).sort((x, y) => y[1] - x[1]), mx = AR[0]?.[1] || 1;
+  const [topo, topoV] = AR[0] || ["", 0], big = C[0];
+  $("m-head").textContent = `${reais(tot)} em compras publicadas em ${Math.round((dia(COMPRAS_PERIODO.ate) - dia(COMPRAS_PERIODO.de)) / 864e5 / 7)} semanas`;
+  $("m-lead").textContent = `Licitações, credenciamentos e contratações diretas que a Prefeitura publicou no Portal Nacional de Contratações Públicas ${per}. A área com mais valor é ${topo}, com ${Math.round(topoV / tot * 100)}%.`;
+  $("m-bars").innerHTML = AR.slice(0, 8).map(([k, v], n) => `<div class="bar wide"><span>${esc(k)}</span><i class="${n?"":"hi"}" style="width:${(v/mx*100).toFixed(1)}%"></i><span>${reais(v)}</span></div>`).join("");
+  $("m-barsrc").innerHTML = `Valor máximo estimado, por área (classificação nossa). Fonte: ${a("https://pncp.gov.br/app/editais?q=&orgaos=" + SITE.cnpj, "PNCP")}.`;
+  $("m-kpisub").textContent = `Compras publicadas ${per}. Os valores são o máximo previsto em cada processo (estimativa da própria Prefeitura).${T.nota ? " " + T.nota : ""}`;
+  $("m-kpilist").innerHTML = [
+   {valor: reais(tot), rotulo: "em compras publicadas", detalhe: `${T.n} licitações e contratações no período.${T.semValor ? ` Em ${T.semValor === 1 ? "uma delas, o valor não foi informado" : T.semValor + " delas, o valor não foi informado"}.` : ""}`},
+   {valor: Math.round(topoV / tot * 100) + "%", rotulo: `do valor é de ${topo}`, detalhe: C.filter(c => c.area === topo).slice(0, 3).map(c => c.oque).join("; ") + "."},
+   {valor: reais(big.valor), rotulo: "maior valor", detalhe: big.oque},
+   {valor: String(T.diretas), rotulo: "contratações sem disputa", detalhe: `Dispensas e inexigibilidades, quando a lei permite contratar direto, somam ${reais(T.valorDiretas)}.`}
+  ].map(x => `<div class="kpi"><b>${esc(x.valor)}</b><span>${esc(x.rotulo)}</span><p>${esc(x.detalhe)}</p></div>`).join("");
+  $("m-tab").innerHTML = `<thead><tr><th>O que a Prefeitura compra</th><th>Área</th><th>Modalidade</th><th>Valor máximo</th><th>Publicado</th><th>Edital</th></tr></thead><tbody>` + C.map(c => `<tr><td><b>${esc(c.oque)}</b>${c.obs ? `<br><span class="src">${esc(c.obs)}</span>` : ""}</td><td>${esc(c.area)}</td><td>${esc(c.mod)}</td><td><b>${reais(c.valor)}</b></td><td>${esc(curta(c.data))}</td><td>${a(c.url, "PNCP")}</td></tr>`).join("") + `</tbody>`;
+ }
+
+ /* ---------- vídeos do canal ---------- */
+ const PLAY = `<svg viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6c5.3 1.4 26.5 1.4 26.5 1.4s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#c4302b"/><path d="M27 34V14l18 10z" fill="#fff"/></svg>`;
+ const INLINE = /github\.io$/.test(location.hostname);
+ function videos(){
+  if (!VIDEOS.length) return;
+  const sec = document.createElement("section");
+  sec.className = "s band vids"; sec.id = "h-videos";
+  sec.innerHTML = `<div class="wrap"><h2 class="sec">No canal André Pádua</h2><p class="sub">Vídeo-ensaios do canal que ajudam a entender o que acontece em Montes Claros.</p><div class="vgrid">` + VIDEOS.map(v => `<a class="vcard" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener" data-v="${esc(v.id)}"><div class="vthumb" style="background:#1d4f4f"><span class="ph">Canal André Pádua · YouTube</span><img alt="" loading="lazy" src="https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/hqdefault.jpg" onerror="this.remove()">${PLAY}</div><div class="vbody"><p class="vt">${esc(v.titulo)}</p><p class="vwhy">${esc(v.porque)}</p><span class="vgo">${INLINE ? "Assistir aqui" : "Assistir no YouTube"}</span></div></a>`).join("") + `</div><p class="vmore"><a href="https://www.youtube.com/@andredpadua" target="_blank" rel="noopener">Ver todos os vídeos do canal</a></p></div>`;
+  $("h-noticias").after(sec);
+  if (INLINE) document.addEventListener("click", ev => {
+   const c = ev.target.closest(".vcard"); if (!c || ev.ctrlKey || ev.metaKey) return;
+   ev.preventDefault();
+   c.querySelector(".vthumb").innerHTML = `<iframe class="vframe" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(c.dataset.v)}?autoplay=1" title="Vídeo do canal André Pádua" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  });
+ }
+
+ /* ---------- arquivo ---------- */
+ function arquivo(){
+  $("eds").innerHTML = EDICOES.map((x, n) => `<button type="button" class="chip" data-e="${n}" aria-pressed="${n===ed}">${esc(curta(x.data))}</button>`).join("");
+  $("foot").textContent = "Observatório da Política em Montes Claros · atualizado diariamente · última edição: " + longa(EDICOES[0].data) + ".";
+ }
+ function busca(){
+  const q = $("q").value.trim().toLowerCase();
+  if (!q) { $("res").innerHTML = ""; return; }
+  const vistos = new Set();
+  const r = [...EDICOES.flatMap(E => E.itens), ...CIDADE.apuracao.itens.map(i => ({...i, tag: "Apuração própria", fonte: i.doc}))]
+   .filter(i => !vistos.has(i.url + i.titulo) && vistos.add(i.url + i.titulo))
+   .filter(i => [i.titulo, i.resumo, i.angulo, i.porque, i.fonte, i.tag].join(" ").toLowerCase().includes(q));
+  $("res").innerHTML = `<p class="src">${r.length} resultado${r.length===1?"":"s"}</p>` + r.map(i => `<div class="row">${a(i.url, i.titulo)}<div class="src">${esc(i.tag)} · ${esc(i.fonte)} · ${esc(curta(i.data))}</div></div>`).join("");
+ }
+
+ /* ---------- abas ---------- */
+ function rota(){
+  const h = location.hash.slice(1).split("/")[0], k = ABAS.includes(h) ? h : INICIO;
+  for (const x of ABAS) { $(x).hidden = x !== k; $("t-"+x).setAttribute("aria-current", x===k ? "page" : "false"); }
+  const t = $("t-"+k), T = t.parentElement; T.scrollTop = Math.max(0, t.offsetTop - T.clientHeight / 2);
+ }
+ addEventListener("hashchange", () => { rota(); scrollTo({top:0}); });
+ $("h-tags").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) { tag = b.dataset.t; principais(); } });
+ $("v-filtros").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) { filtroVer = b.dataset.f; vereadores(); $("v-filtros").querySelector("[aria-pressed=true]").focus(); } });
+ document.addEventListener("click", ev => { const b = ev.target.closest("[data-aba]"); if (b) location.hash = "#" + b.dataset.aba; });
+ $("a-eixos").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) { eixo = b.dataset.t; apuracao(); } });
+ document.addEventListener("click", ev => { const b = ev.target.closest("[data-go]"); if (b) $(b.dataset.go)?.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); });
+ $("eds").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) { ed = +b.dataset.e; tag = "Todas"; principais(); arquivo(); location.hash = "#hoje"; scrollTo({top:0}); } });
+ $("q").addEventListener("input", busca);
+ addEventListener("load", () => { if (location.hash) scrollTo({top:0}); });
+ rota(); principais(); apuracao(); camara(); vereadores(); cidade(); secretarias(); dinheiro(); videos(); arquivo(); busca();
+}
+</script>
+<!-- compartilhar: botão de compartilhar em cada notícia e informação (pedido do André, 2026-12-22); não remover -->
+<link rel="stylesheet" href="compartilhar/compartilhar.css">
+<script src="compartilhar/compartilhar.js" data-site="https://andredpadua.github.io/observatorio-da-politica-em-montes-claros/" defer></script>
+<script src="comentarios/comentarios.js" data-site="montes-claros" data-url="https://andredpadua.github.io/observatorio-da-politica-em-montes-claros/" defer></script>
+<link rel="stylesheet" href="curtidas/curtidas.css">
+<script src="curtidas/curtidas.js" data-site="montes-claros" defer></script>
+<!-- /compartilhar -->
+<!-- voltar-topo: só a seta de voltar ao topo, no alto da tela, à direita, logo abaixo do cabeçalho (nunca sobre ele nem sobre a barra do celular); aparece depois que a página rola; sem opção de mudar a letra (pedidos do André em 2026-12-21 e 2026-12-22); não remover -->
+<style>
+#voltar-topo{position:fixed;right:max(12px,env(safe-area-inset-right,0px));top:calc(var(--cab,132px) + 8px);z-index:4;display:grid;place-content:center;width:48px;height:48px;padding:0;border-radius:50%;border:2px solid var(--bg);background:var(--ink);color:var(--bg);box-shadow:0 2px 10px rgb(0 0 0/.35);cursor:pointer}
+#voltar-topo[hidden]{display:none}
+#voltar-topo:hover{background:var(--teal)}
+@media print{#voltar-topo{display:none}}
+</style>
+<button type="button" id="voltar-topo" aria-label="Voltar ao topo" title="Voltar ao topo" hidden><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button>
+<script>
+(() => {
+ const bt = document.getElementById("voltar-topo"), cab = document.querySelector(".cab");
+ const ver = () => { bt.hidden = scrollY < 300; };
+ addEventListener("scroll", ver, {passive: true}); ver();
+ bt.addEventListener("click", () => scrollTo({top: 0, behavior: "instant"}));
+ /* a altura do cabeçalho muda com o tamanho da tela: a seta acompanha */
+ if (cab) new ResizeObserver(() => document.documentElement.style.setProperty("--cab", cab.offsetHeight + "px")).observe(cab);
+})();
+</script>
+<!-- /voltar-topo -->
+</body>
+</html>
