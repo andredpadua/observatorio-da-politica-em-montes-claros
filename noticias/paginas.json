@@ -281,5 +281,137 @@
   },
   "previa": "1-1obsiiz",
   "fatos": []
+ },
+ {
+  "endereco": "educacao-ganha-1-034-servidores-efetivos",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Educação ganha 1.034 servidores efetivos",
+   "resumo": "Foram 28 nomeações em 19/12 e 1.006 em 22/12. O total é cálculo do observatório.",
+   "angulo": "Efetivo fica na escola e reduz a troca de professor no meio do ano. O gasto passa a ser permanente na folha.",
+   "fonte": "Prefeitura de Montes Claros",
+   "url": "https://portal.montesclaros.mg.gov.br/noticia/educacao/valorizacao-da-educacao-prefeitura-de-montes-claros-nomeia-novos-professores-efetivos-da-rede-municipal",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-23",
+    "texto": "1.034 nomeados na Educação",
+    "url": "https://portal.montesclaros.mg.gov.br/noticia/educacao/valorizacao-da-educacao-prefeitura-de-montes-claros-nomeia-novos-professores-efetivos-da-rede-municipal"
+   }
+  ],
+  "previa": "1-1shw0tm"
+ },
+ {
+  "endereco": "asfalto-ate-santa-rosa-de-lima-vai-a-licitacao",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Asfalto até Santa Rosa de Lima vai a licitação",
+   "resumo": "A obra completa a pavimentação da estrada de acesso ao distrito, com teto de R$ 2,2 milhões. As empresas podem mandar propostas até 11 de janeiro.",
+   "angulo": "O valor é o máximo previsto no edital. O preço final sai da disputa.",
+   "fonte": "PNCP",
+   "url": "https://pncp.gov.br/app/editais/22678874000135/2027/14",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-11",
+    "texto": "Fim do prazo das propostas para o asfalto da estrada de Santa Rosa de Lima.",
+    "url": "https://pncp.gov.br/app/editais/22678874000135/2027/14"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-21",
+    "texto": "Asfalto para Santa Rosa de Lima",
+    "url": "https://pncp.gov.br/app/editais/22678874000135/2027/14"
+   }
+  ],
+  "previa": "1-1evvtb"
+ },
+ {
+  "endereco": "hipolabor-preve-investir-r-180-milhoes-em-2027",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Hipolabor prevê investir R$ 180 milhões em 2027",
+   "resumo": "O principal projeto é ampliar a fábrica de Montes Claros, com uma área para envasar remédios injetáveis. Em 2026, a empresa aplicou R$ 80 milhões na unidade.",
+   "angulo": "É previsão da empresa e inclui também pesquisa. O anúncio não diz quantos empregos serão criados.",
+   "fonte": "Prefeitura de Montes Claros",
+   "url": "https://portal.montesclaros.mg.gov.br/noticia/aceleracao-economica/polo-farmaceutico-em-expansao-hipolabor-anuncia-previsao-de-investimentos-de-r-180-milhoes-para-2027-com-expansao-da-unidade-de-montes-claros",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [],
+  "previa": "1-1f45l9n"
+ },
+ {
+  "endereco": "rodoviaria-espera-41-mais-desembarques-no-natal",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Rodoviária espera 41% mais desembarques no Natal",
+   "resumo": "Os embarques devem crescer 22%. A Prefeitura pediu ônibus extras às empresas e reforço da Guarda Municipal.",
+   "angulo": "Na volta do feriado, vale chegar 20 minutos antes e comprar só nos canais das empresas.",
+   "fonte": "Prefeitura de Montes Claros",
+   "url": "https://portal.montesclaros.mg.gov.br/noticia/natal-encontros-e-reencontros-prefeitura-de-montes-claros-reforca-estrutura-da-rodoviaria-para-aumento-do-fluxo-de-passageiros-no-natal",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [],
+  "previa": "1-1gbi9bb"
+ },
+ {
+  "endereco": "praca-carlos-leite-no-cidade-nova-esta-em-obras",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Praça Carlos Leite, no Cidade Nova, está em obras",
+   "resumo": "A reforma inclui melhorias na estrutura e no paisagismo.",
+   "angulo": "O anúncio não traz a data de entrega nem o custo.",
+   "fonte": "Prefeitura de Montes Claros",
+   "url": "https://portal.montesclaros.mg.gov.br/noticia/ambiente-bem-estar-animal-e-sustentabilidade/falta-pouco-obras-de-revitalizacao-da-praca-carlos-leite-no-bairro-cidade-nova-seguem-a-todo-vapor",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [],
+  "previa": "1-ai6vwg"
+ },
+ {
+  "endereco": "nascem-os-primeiros-bezerros-do-programa-de-melhoramento",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Nascem os primeiros bezerros do programa de melhoramento",
+   "resumo": "Um produtor recebeu embriões em nove vacas e já tem três bezerros. O programa dá também assistência veterinária.",
+   "angulo": "A técnica é cara para o pequeno produtor. O resultado vai aparecer no leite e na renda.",
+   "fonte": "Prefeitura de Montes Claros",
+   "url": "https://portal.montesclaros.mg.gov.br/noticia/tecnologia-que-gera-vida-e-oportunidades-no-campo-nascem-os-primeiros-bezerros-do-programa-de-melhoramento-genetico-da-prefeitura-de-montes-claro",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [],
+  "previa": "1-k0vqkw"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-62-milhoes-em-compras-73-em-saude",
+  "publicada": "2026-12-25",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 62 milhões em compras, 73% em saúde",
+   "resumo": "Foram 74 licitações e contratações de 5/11 a 25/12. Vários postos de saúde, de cerca de R$ 3 milhões cada, estão entre as maiores.",
+   "porque": "O contrato de R$ 109,6 milhões com o hospital, sem disputa, é de 4/11 e ficou fora deste período.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=22678874000135",
+   "docs": [],
+   "data": "2026-12-25"
+  },
+  "fatos": [],
+  "previa": "1-14uf373"
  }
 ]
