@@ -758,6 +758,8 @@ if (location.hostname === "andredpadua.github.io") {
    VOTACOES: votações nominais divididas, mais recente primeiro (vazia onde a Câmara não publica o voto individual em dados abertos).
    COMPRAS: as maiores contratações no PNCP no período COMPRAS_PERIODO; COMPRAS_TOTAL: soma de TODAS as do período, com "areas".
    PERFIS (aba Vereadores): fica em vereadores.js. Nome, endereços e exemplos da cidade: cidade.js. Datas sempre "AAAA-MM-DD".
+   Cada notícia de EDICOES e da apuração ganha sozinha uma página em noticias/ (não editar essa pasta à mão). Votos, situação do projeto e linha do tempo entram
+   quando a url aponta para o mesmo projeto, lei ou compra: prefira o endereço do projeto ou da lei no sistema da Câmara e pncp.gov.br/app/editais/... em url ou docs.
    ===================================================================== */
 const SITE = SITE_CIDADE;
 const EDICOES = [
@@ -1158,7 +1160,8 @@ const VIDEOS = [
 </script>
 <!-- compartilhar: botão de compartilhar em cada notícia e informação (pedido do André, 2026-12-22); não remover -->
 <link rel="stylesheet" href="compartilhar/compartilhar.css">
-<script src="compartilhar/compartilhar.js" data-site="https://andredpadua.github.io/observatorio-da-politica-em-montes-claros/" defer></script>
+<!-- data-paginas: cada notícia tem página própria na pasta noticias/, criada pelo GitHub Actions (pedido do André em 2026-12-25); não remover -->
+<script src="compartilhar/compartilhar.js" data-site="https://andredpadua.github.io/observatorio-da-politica-em-montes-claros/" data-paginas="noticias/enderecos.json" defer></script>
 <script src="comentarios/comentarios.js" data-site="montes-claros" data-url="https://andredpadua.github.io/observatorio-da-politica-em-montes-claros/" defer></script>
 <link rel="stylesheet" href="curtidas/curtidas.css">
 <script src="curtidas/curtidas.js" data-site="montes-claros" defer></script>

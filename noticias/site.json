@@ -1,0 +1,15 @@
+{
+ "nome": "Observatório da Política em Montes Claros",
+ "url": "https://andredpadua.github.io/observatorio-da-politica-em-montes-claros/",
+ "de": "de Montes Claros",
+ "dados": "CIDADE",
+ "materia": "https://sapl.montesclaros.mg.leg.br/materia/",
+ "veto": "do prefeito",
+ "retirar": true,
+ "ilustracao": "Ilustração de Montes Claros",
+ "escuro": [
+  696,
+  912
+ ],
+ "largura": 1200
+}
