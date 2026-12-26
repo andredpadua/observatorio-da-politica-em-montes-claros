@@ -404,14 +404,114 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 62 milhões em compras, 73% em saúde",
-   "resumo": "Foram 74 licitações e contratações de 5/11 a 25/12. Vários postos de saúde, de cerca de R$ 3 milhões cada, estão entre as maiores.",
+   "resumo": "Foram 72 licitações e contratações de 6/11 a 26/12. Vários postos de saúde, de cerca de R$ 3 milhões cada, estão entre as maiores.",
    "porque": "O contrato de R$ 109,6 milhões com o hospital, sem disputa, é de 4/11 e ficou fora deste período.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=22678874000135",
    "docs": [],
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   "fatos": [],
   "previa": "1-14uf373"
+ },
+ {
+  "endereco": "demolicao-no-sao-lucas-deixa-familias-sem-teto-dizem-moradores",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Demolição no São Lucas deixa famílias sem teto, dizem moradores",
+   "resumo": "A ação foi em 22/12. A Prefeitura diz cumprir decisão judicial em área verde, com oficial de Justiça, e que só retirou cercas, muros e obras sem acabamento. Moradores relatam falta de diálogo e de abrigo.",
+   "angulo": "Segundo O Norte, a Justiça só autorizou retomar construções comprovadamente vazias. Onde houver família vulnerável, o serviço deve parar e o juiz tem de ser avisado.",
+   "fonte": "O Norte",
+   "url": "https://onorte.net/montesclaros/prefeitura-de-montes-claros-derruba-casas-e-deixa-moradores-sem-teto-e-sem-assistencia-1.1145715",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-24",
+    "texto": "Demolições no São Lucas",
+    "url": "https://onorte.net/montesclaros/prefeitura-de-montes-claros-derruba-casas-e-deixa-moradores-sem-teto-e-sem-assistencia-1.1145715"
+   }
+  ],
+  "previa": "1-1jekhvp"
+ },
+ {
+  "endereco": "exames-de-laboratorio-para-o-sus-r-815-8-mil",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Exames de laboratório para o SUS: R$ 815,8 mil",
+   "resumo": "A Prefeitura credenciou empresa para coletar material, fazer as análises e entregar os resultados à rede municipal. Não houve disputa de preço.",
+   "angulo": "No credenciamento, quem cumpre as regras pode ser contratado pelo mesmo valor. O que faz diferença para o paciente é o prazo do resultado.",
+   "fonte": "PNCP",
+   "url": "https://pncp.gov.br/app/editais/22678874000135/2026/540",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-1bhny93"
+ },
+ {
+  "endereco": "taxi-e-transporte-escolar-precisam-renovar-o-cadastro",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Táxi e transporte escolar precisam renovar o cadastro",
+   "resumo": "Taxistas têm até 15 de janeiro para entregar os documentos, e a vistoria do carro é marcada depois. No transporte escolar, o prazo vai de 4 de janeiro a 4 de fevereiro, na MCTrans.",
+   "angulo": "Pais que contratam van podem pedir o comprovante da vistoria antes do início das aulas.",
+   "fonte": "Webterra",
+   "url": "https://webterra.com.br/2026/12/11/taxistas-de-montes-claros-devem-fazer-recadastramento-e-vistoria-dos-veiculos-para-2027-veja-o-que-e-necessario/",
+   "data": "2026-12-11"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-04",
+    "texto": "Começa o recadastramento do transporte escolar, que vai até 4 de fevereiro.",
+    "url": "https://webterra.com.br/2026/12/11/taxistas-de-montes-claros-devem-fazer-recadastramento-e-vistoria-dos-veiculos-para-2027-veja-o-que-e-necessario/"
+   },
+   {
+    "tipo": "agenda",
+    "data": "2027-01-15",
+    "texto": "Fim do prazo para o recadastramento de taxistas.",
+    "url": "https://webterra.com.br/2026/12/11/taxistas-de-montes-claros-devem-fazer-recadastramento-e-vistoria-dos-veiculos-para-2027-veja-o-que-e-necessario/"
+   }
+  ],
+  "previa": "1-1klja8q"
+ },
+ {
+  "endereco": "acesso-a-comunidade-de-santa-rita-rural-esta-em-obras",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Acesso à comunidade de Santa Rita Rural está em obras",
+   "resumo": "A Esurb, empresa municipal, fiscaliza o serviço, feito por uma empresa contratada. A comunidade fica às margens da BR-135.",
+   "angulo": "A Prefeitura não informou custo, extensão nem prazo da obra.",
+   "fonte": "Prefeitura de Montes Claros",
+   "url": "https://portal.montesclaros.mg.gov.br/noticia/para-assegurar-a-qualidade-esurb-fiscaliza-obras-de-acesso-a-comunidade-de-santa-rita-rural",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-wl97he"
+ },
+ {
+  "endereco": "dois-postos-de-saude-abrem-neste-sabado",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Dois postos de saúde abrem neste sábado",
+   "resumo": "As unidades Santo Antônio II e Chiquinho Guimarães atendem das 7h às 19h em 26/12. As feiras da Ceanorte voltam na segunda (28).",
+   "angulo": "Para casos leves, os postos poupam a espera nos hospitais.",
+   "fonte": "Prefeitura de Montes Claros",
+   "url": "https://portal.montesclaros.mg.gov.br/noticia/abre-e-fecha-confira-o-funcionamento-dos-servicos-da-prefeitura-durante-o-feriadao-de-natal_23_12_2026_16_27_38",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-93pena"
  }
 ]
