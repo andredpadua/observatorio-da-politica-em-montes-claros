@@ -529,5 +529,60 @@
   },
   "fatos": [],
   "previa": "1-1fd66vm"
+ },
+ {
+  "endereco": "calor-de-grande-perigo-vai-ate-as-23h59-de-terca",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Calor de grande perigo vai até as 23h59 de terça",
+   "resumo": "O Inmet prorrogou neste domingo (27) o aviso para Montes Claros e o Norte de Minas. O calor passa em 5 °C a média da época.",
+   "angulo": "Beba água, evite o sol das 10h às 17h e prefira roupa leve. Quem passar mal deve ir ao posto de saúde ou ligar para o SAMU, no 192.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/tempo/2026/12/27/calor-5c-acima-da-media-ha-5-dias-com-risco-a-saude-inmet-poe-montes-claros-em-alerta-vermelho",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-29",
+    "texto": "Fim previsto do alerta de onda de calor, às 23h59.",
+    "url": "https://www.otempo.com.br/tempo/2026/12/27/calor-5c-acima-da-media-ha-5-dias-com-risco-a-saude-inmet-poe-montes-claros-em-alerta-vermelho"
+   }
+  ],
+  "previa": "1-1825l5j"
+ },
+ {
+  "endereco": "estado-manda-r-167-3-mil-contra-a-tuberculose",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Estado manda R$ 167,3 mil contra a tuberculose",
+   "resumo": "O dinheiro vem em 12 parcelas mensais e só pode ser usado no combate à doença. Januária e Pirapora recebem R$ 109,3 mil cada uma.",
+   "angulo": "O repasse equivale a cerca de R$ 13,9 mil por mês (cálculo do observatório). Tosse por três semanas ou mais é motivo para procurar o posto: o exame e o tratamento são gratuitos no SUS.",
+   "fonte": "O Norte",
+   "url": "https://onorte.net/saude/norte-de-minas-recebe-386-mil-para-ac-es-de-enfrentamento-da-doenca-1.1145717",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-1m976yc"
+ },
+ {
+  "endereco": "carretas-grandes-tem-horario-proibido-no-ano-novo",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Carretas grandes têm horário proibido no Ano-Novo",
+   "resumo": "Nas rodovias federais de Minas, veículos de carga acima dos limites de peso ou tamanho não podem rodar das 16h às 22h em 31/12 e das 6h às 12h em 1º/1.",
+   "angulo": "A regra é da Polícia Rodoviária Federal. Emergência nessas rodovias, como a BR-251: 191.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/21/circulacao-de-veiculos-de-carga-em-rodovias-de-mg-e-restringida-pela-prf-veja-detalhes",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-ubbjjf"
  }
 ]
