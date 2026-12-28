@@ -584,5 +584,83 @@
   "edicao_de": "2026-12-27",
   "fatos": [],
   "previa": "1-ubbjjf"
+ },
+ {
+  "endereco": "matricula-na-rede-estadual-vai-ate-15-de-janeiro",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Matrícula na rede estadual vai até 15 de janeiro",
+   "resumo": "A confirmação é presencial, na escola indicada pelo sistema de cadastro do estado. É preciso levar identidade ou certidão, CPF do estudante, comprovante de residência e, para menores de idade, documentos de um responsável.",
+   "angulo": "Ver o nome na lista não garante a vaga. Quem não for à escola no prazo fica para as vagas que sobrarem.",
+   "fonte": "Webterra",
+   "url": "https://webterra.com.br/2026/12/28/matriculas-na-rede-estadual-de-ensino-de-minas-gerais-comecam-nesta-segunda-feira-saiba-como-efetivar-a-matricula/",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-15",
+    "texto": "Último dia para confirmar a matrícula na rede estadual.",
+    "url": "https://webterra.com.br/2026/12/28/matriculas-na-rede-estadual-de-ensino-de-minas-gerais-comecam-nesta-segunda-feira-saiba-como-efetivar-a-matricula/"
+   }
+  ],
+  "previa": "1-t27bb2"
+ },
+ {
+  "endereco": "reveillon-no-interlagos-tera-fogos-sem-barulho",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Réveillon no Interlagos terá fogos sem barulho",
+   "resumo": "A festa da Prefeitura começa às 19h de 31/12, na Esplanada da Lagoa do Interlagos. Júnior Sareva abre os shows às 21h, e a Banda Espelho Mágico toca em seguida. Os fogos são à meia-noite.",
+   "angulo": "A Lei 5.948, de janeiro, só permite fogos sem estampido. O custo da festa não foi divulgado na programação.",
+   "fonte": "Webterra",
+   "url": "https://webterra.com.br/2026/12/15/reveillon-2027-em-montes-claros-tera-shows-e-queima-de-fogos-confira-a-programacao-da-virada/",
+   "data": "2026-12-15"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-31",
+    "texto": "Réveillon na Lagoa do Interlagos, a partir das 19h, com fogos sem estampido.",
+    "url": "https://webterra.com.br/2026/12/15/reveillon-2027-em-montes-claros-tera-shows-e-queima-de-fogos-confira-a-programacao-da-virada/"
+   }
+  ],
+  "previa": "1-5zs1ee"
+ },
+ {
+  "endereco": "cidade-preve-54-onibus-eletricos-ate-junho-de-2027",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Cidade prevê 54 ônibus elétricos até junho de 2027",
+   "resumo": "O primeiro chegou em 14 de novembro. Os dois lotes já comprados somam 22 veículos e R$ 59,9 milhões, em cálculo do observatório. Outra licitação, de 27 ônibus, tem orçamento de R$ 118,5 milhões.",
+   "angulo": "A MCTrans diz que comprar a frota com dinheiro público tira esse custo da passagem. Falta mostrar quanto ele pesa hoje nos R$ 4,60.",
+   "fonte": "Ônibus & Transporte",
+   "url": "https://onibusetransporte.com/2026/12/13/onibus-eletricos-caio-e-millennium-eletra-montes-claros-mocbus/",
+   "data": "2026-12-13"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-1ldnbdy"
+ },
+ {
+  "endereco": "ar-seco-aumenta-risco-de-incendio-ate-terca",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ar seco aumenta risco de incêndio até terça",
+   "resumo": "O aviso amarelo do Inmet vale até as 18h de 29/12, com umidade abaixo de 30%. O alerta vermelho de calor segue até as 23h59 do mesmo dia.",
+   "angulo": "A Defesa Civil pede para não queimar lixo nem mato. Em emergência, os telefones são 199 e 193.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/tempo/2026/12/27/ar-seco-pode-cair-a-20-em-montes-claros-e-regiao-e-inmet-emite-alerta-amarelo-para-incendios-e-saude",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-18ct2cv"
  }
 ]
