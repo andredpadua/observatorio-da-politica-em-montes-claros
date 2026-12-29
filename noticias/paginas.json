@@ -662,5 +662,115 @@
   "edicao_de": "2026-12-28",
   "fatos": [],
   "previa": "1-18ct2cv"
+ },
+ {
+  "endereco": "pf-indicia-quatro-homens-por-ataque-a-vereadora-iara-pimentel",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "PF indicia quatro homens por ataque à vereadora Iara Pimentel",
+   "resumo": "Professora Iara Pimentel (PT) foi atingida na cabeça por objetos, entre eles pedras de gelo, durante uma carreata na véspera do segundo turno. Os crimes apontados são lesão corporal e perturbação de propaganda eleitoral.",
+   "angulo": "Indiciamento é a conclusão da polícia, não uma condenação. O caso está agora com a Justiça Eleitoral. A versão dos quatro não consta na reportagem.",
+   "fonte": "BH 24 Horas",
+   "url": "https://bh24horas.com.br/minas-gerais/policia-federal-indicia-quatro-homens-por-agressao-contra-vereadora-durante-carreata-em-montes-claros/",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-bau92i"
+ },
+ {
+  "endereco": "prefeitura-marca-inicio-de-obras-em-cinco-espacos-esportivos",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Prefeitura marca início de obras em cinco espaços esportivos",
+   "resumo": "A lista inclui a reforma do Ginásio José Correa Machado, vestiários em Santa Rosa de Lima e no Jardim Primavera e dois espaços comunitários, no Nova Suíça e no Distrito Industrial. A assinatura foi marcada para a noite de 28/12.",
+   "angulo": "A Prefeitura não informou valor nem prazo de cada obra. São os dois dados que permitem cobrar a entrega.",
+   "fonte": "Prefeitura de Montes Claros",
+   "url": "https://portal.montesclaros.mg.gov.br/noticia/esporte-lazer-e-juventude/ordens-de-servico-prefeitura-anuncia-construcao-e-reforma-de-espacos-esportivos",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-28",
+    "texto": "Cinco obras de esporte",
+    "url": "https://portal.montesclaros.mg.gov.br/noticia/esporte-lazer-e-juventude/ordens-de-servico-prefeitura-anuncia-construcao-e-reforma-de-espacos-esportivos"
+   }
+  ],
+  "previa": "1-1o88v8t"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-e-estendido-ate-quarta-30",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor é estendido até quarta (30)",
+   "resumo": "O novo aviso do Inmet vale das 0h às 23h59 de quarta-feira, com temperatura 5 °C acima da média.",
+   "angulo": "A orientação é beber água e evitar o sol das 10h às 17h. Em caso de mal-estar, procure um posto de saúde ou ligue 192.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/tempo/2026/12/28/inmet-poe-montes-claros-em-alerta-vermelho-de-onda-de-calor-5c-acima-da-media-risco-a-saude",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-30",
+    "texto": "Fim previsto do alerta de onda de calor, às 23h59.",
+    "url": "https://www.otempo.com.br/tempo/2026/12/28/inmet-poe-montes-claros-em-alerta-vermelho-de-onda-de-calor-5c-acima-da-media-risco-a-saude"
+   }
+  ],
+  "previa": "1-13qk370"
+ },
+ {
+  "endereco": "lagoa-do-interlagos-passa-por-limpeza-para-o-reveillon",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Lagoa do Interlagos passa por limpeza para o Réveillon",
+   "resumo": "O espelho d’água foi limpo antes da festa de quinta (31), que começa às 19h e tem shows a partir das 21h. Os fogos da meia-noite são sem estampido.",
+   "angulo": "Fogos sem barulho poupam bebês, idosos, pessoas com sensibilidade auditiva e animais.",
+   "fonte": "Prefeitura de Montes Claros",
+   "url": "https://portal.montesclaros.mg.gov.br/noticia/ambiente-bem-estar-animal-e-sustentabilidade/prefeitura-revitaliza-lagoa-do-interlagos-para-o-reveillon-espelho-dagua-esta-praticamente-limpo-apos-trabalho-que-respeitou-a-legislacao-ambient",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-rtfuf2"
+ },
+ {
+  "endereco": "praca-carlos-leite-ganha-brinquedos",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Praça Carlos Leite ganha brinquedos",
+   "resumo": "O playground faz parte da reforma da praça do bairro Cidade Nova, que segue em obras.",
+   "angulo": "A data de entrega ainda não foi divulgada.",
+   "fonte": "Prefeitura de Montes Claros",
+   "url": "https://portal.montesclaros.mg.gov.br/noticia/ambiente-bem-estar-animal-e-sustentabilidade/mais-lazer-e-diversao-para-as-familias-praca-carlos-leite-no-cidade-nova-ganha-playground",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-dboolc"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-60-3-milhoes-em-compras-75-em-saude",
+  "publicada": "2026-12-29",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 60,3 milhões em compras, 75% em saúde",
+   "resumo": "Foram 73 licitações e contratações de 9/11 a 29/12. Vários postos de saúde, de cerca de R$ 3 milhões cada, estão entre as maiores.",
+   "porque": "O contrato de R$ 109,6 milhões com o hospital, sem disputa, é de 4/11 e ficou fora deste período.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=22678874000135",
+   "docs": [],
+   "data": "2026-12-29"
+  },
+  "fatos": [],
+  "previa": "1-1708hsc"
  }
 ]
