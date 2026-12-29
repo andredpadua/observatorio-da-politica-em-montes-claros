@@ -677,7 +677,8 @@
   },
   "edicao_de": "2026-12-29",
   "fatos": [],
-  "previa": "1-bau92i"
+  "previa": "1-bau92i",
+  "retirada": "auto"
  },
  {
   "endereco": "prefeitura-marca-inicio-de-obras-em-cinco-espacos-esportivos",
@@ -772,5 +773,69 @@
   },
   "fatos": [],
   "previa": "1-1708hsc"
+ },
+ {
+  "endereco": "ponte-de-concreto-liga-os-bairros-edgar-pereira-e-amazonas",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ponte de concreto liga os bairros Edgar Pereira e Amazonas",
+   "resumo": "Ela substitui a passagem de madeira, que precisava de reparos frequentes, e recebeu o nome de Joaquim Peroba, morador que treinava meninos do bairro no futebol.",
+   "angulo": "O caminho fica mais curto para o Hospital das Clínicas Dr. Mário Ribeiro, escolas e o Distrito Industrial. A Prefeitura não informou o custo.",
+   "fonte": "Prefeitura de Montes Claros",
+   "url": "https://portal.montesclaros.mg.gov.br/noticia/infraestrutura-e-planejamento-urbano/memoria-e-pertencimento-joaquim-peroba-o-homem-que-uniu-geracoes-pelo-futebol-agora-da-nome-a-ponte-que-une-dois-bairros-de-montes-claros",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-1id1g0m"
+ },
+ {
+  "endereco": "campos-eliseos-pode-virar-distrito",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Campos Elíseos pode virar distrito",
+   "resumo": "A Prefeitura contratou a Fundação João Pinheiro para estudar a mudança. A comunidade rural tem cerca de 800 moradores e fica a 19 km do Centro. A estrada de acesso está recebendo asfalto reaproveitado das ruas recapeadas.",
+   "angulo": "O estudo ainda vai dizer se a mudança é viável. O prazo e o valor do contrato não foram informados.",
+   "fonte": "Prefeitura de Montes Claros",
+   "url": "https://portal.montesclaros.mg.gov.br/noticia/encurtando-caminhos-com-sustentabilidade-asfalto-que-sai-das-ruas-da-cidade-melhora-a-vida-de-quem-mora-no-campo",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-pq61gs"
+ },
+ {
+  "endereco": "bueiros-de-nove-bairros-passam-por-limpeza",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Bueiros de nove bairros passam por limpeza",
+   "resumo": "O serviço chega a Cintra, Monte Alegre, Lourdes, Vila Prodacon, Conjunto JK, Jaraguá I, Cândida Câmara, Melo e Alto São João, com troca de tampas.",
+   "angulo": "É prevenção contra alagamento antes da volta da chuva.",
+   "fonte": "Prefeitura de Montes Claros",
+   "url": "https://portal.montesclaros.mg.gov.br/noticia/manutencao-diaria-prefeitura-intensifica-capina-limpeza-de-bueiros-e-operacao-tapa-buracos",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-1o7d5b3"
+ },
+ {
+  "endereco": "pf-indicia-quatro-homens-por-ataque-a-vereadora-iara-pimentel-2026-12-29",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "PF indicia quatro homens por ataque à vereadora Iara Pimentel",
+   "resumo": "Professora Iara Pimentel (PT) foi atingida na cabeça por objetos, entre eles pedras de gelo, durante uma carreata na véspera do segundo turno. Os crimes apontados são lesão corporal e perturbação de propaganda eleitoral.",
+   "angulo": "Indiciamento é a conclusão da polícia, não uma condenação. O Ministério Público Eleitoral decide agora se denuncia, pede mais apuração ou arquiva. Dois dos quatro admitiram ter jogado gelo; os outros dois negam ter atirado objetos.",
+   "fonte": "O Fator",
+   "url": "https://ofator.com.br/informacao/pf-indicia-quatro-por-ataque-a-carreata-de-apoiadores-de-lula-que-feriu-vereadora-em-montes-claros/",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-bau92i"
  }
 ]
