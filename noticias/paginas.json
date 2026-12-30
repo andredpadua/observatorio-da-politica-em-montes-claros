@@ -1004,5 +1004,51 @@
   },
   "fatos": [],
   "previa": "1-1h10pih"
+ },
+ {
+  "endereco": "o-que-abre-e-fecha-de-quinta-a-domingo",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "O que abre e fecha de quinta a domingo",
+   "resumo": "Dois postos de saúde, Santo Antônio II e Chiquinho Guimarães, atendem das 7h às 19h de 31/12 a 3/1. A UPA e o Alpheu de Quadros ficam abertos 24 horas. A coleta de lixo é normal todos os dias.",
+   "angulo": "Quinta (31) é ponto facultativo, com ônibus e mercados normais. Na sexta (1º), os mercados fecham e os ônibus rodam com horário de domingo.",
+   "fonte": "Prefeitura de Montes Claros",
+   "url": "https://portal.montesclaros.mg.gov.br/noticia/abre-e-fecha-de-fim-de-ano-confira-o-que-funciona-durante-o-feriado-de-ano-novo-em-montes-claros",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-01",
+    "texto": "Ônibus com horário de domingo. Mercados fechados. Coleta de lixo normal.",
+    "url": "https://portal.montesclaros.mg.gov.br/noticia/abre-e-fecha-de-fim-de-ano-confira-o-que-funciona-durante-o-feriado-de-ano-novo-em-montes-claros"
+   }
+  ],
+  "previa": "1-nvyvog"
+ },
+ {
+  "endereco": "avenida-do-interlagos-fica-fechada-ate-4-de-janeiro",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Avenida do Interlagos fica fechada até 4 de janeiro",
+   "resumo": "O bloqueio da Avenida Francisco Pérez vai da Avenida Governador Magalhães Pinto à Rua Lagoa Taboa e termina às 18h do dia 4. A Prefeitura espera cerca de 10 mil pessoas na festa da virada.",
+   "angulo": "Moradores e clientes do comércio entram pela Rua Lagoa Taboa. Agentes de trânsito trabalham no local das 5h de quinta (31) às 15h de sexta (1º).",
+   "fonte": "Prefeitura de Montes Claros",
+   "url": "https://portal.montesclaros.mg.gov.br/noticia/interlagos-mctrans-prepara-operacao-especial-de-transito-para-o-reveillon-na-lagoa",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-04",
+    "texto": "Avenida Francisco Pérez, no Interlagos, é liberada às 18h.",
+    "url": "https://portal.montesclaros.mg.gov.br/noticia/interlagos-mctrans-prepara-operacao-especial-de-transito-para-o-reveillon-na-lagoa"
+   }
+  ],
+  "previa": "1-1hzvgti"
  }
 ]
