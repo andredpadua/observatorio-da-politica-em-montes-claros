@@ -1,6 +1,6 @@
 /* Gerado por vereadores/gerar.py com dados do SAPL da Câmara de Montes Claros. Não edite à mão. */
 const PERFIS = {
-"atualizado":"2027-01-01",
+"atualizado":"2027-01-02",
 "fonte":"Sistema da Câmara (SAPL)",
 "fonteUrl":"https://sapl.montesclaros.mg.leg.br/",
 "materia":"https://sapl.montesclaros.mg.leg.br/materia/",
