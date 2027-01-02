@@ -206,7 +206,12 @@
     "texto": "Auxílio para material escolar",
     "url": "https://www.montesclaros.mg.leg.br/institucional/noticias/camara-aprova-auxilio-para-material-escolar-incentivo-ao-esporte-e-projetos-de-inclusao-social"
    }
-  ]
+  ],
+  "situacao": {
+   "projeto": "Auxílio Estudante (PL 215/2026)",
+   "texto": "Aprovado em 8/12",
+   "data": "2026-12-08"
+  }
  },
  {
   "endereco": "orcamento-de-2027-sera-de-r-3-3-bilhoes",
@@ -1265,5 +1270,147 @@
   },
   "fatos": [],
   "previa": "1-1bebsmf"
+ },
+ {
+  "endereco": "estadio-juvencao-sera-cedido-de-graca-ao-north",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Estádio Juvenção será cedido de graça ao North",
+   "resumo": "A Prefeitura abriu em 30/12 o processo para o clube usar e explorar o Estádio Juvêncio Augusto Soares por tempo limitado. Não há repasse de dinheiro neste ato. Ainda faltam o parecer jurídico e a confirmação final.",
+   "angulo": "Em 8/12, a Câmara também autorizou patrocínio de R$ 2 milhões ao clube. Falta conhecer o prazo da cessão, quem paga a manutenção e para onde vai a renda dos jogos.",
+   "fonte": "PNCP",
+   "url": "https://pncp.gov.br/app/editais/22678874000135/2026/550",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2027-01-02",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Juvenção: clube poderá explorar o estádio sem pagar à Prefeitura",
+   "resumo": "A inexigibilidade 215/2026 formaliza a cessão gratuita e temporária ao North, com base na Lei 6.060, de 10/12/2026. O clube terá de conservar o estádio e cumprir contrapartidas sociais e esportivas. A Prefeitura fiscaliza.",
+   "porque": "O termo não diz por quanto tempo nem quanto o clube pode arrecadar. Essas respostas devem estar no contrato de cessão.",
+   "doc": "Termo de inexigibilidade no PNCP",
+   "url": "https://pncp.gov.br/app/editais/22678874000135/2026/550",
+   "docs": [],
+   "data": "2026-12-30"
+  },
+  "situacao": {
+   "projeto": "Apoio ao esporte (PL 213/2026)",
+   "texto": "Aprovado em 8/12. A cessão do estádio, pela Lei 6.060, começou a ser formalizada em 30/12",
+   "data": "2026-12-30"
+  },
+  "fatos": [],
+  "previa": "1-pz8xc"
+ },
+ {
+  "endereco": "formulas-alimentares-exigidas-pela-justica-vao-a-pregao",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Fórmulas alimentares exigidas pela Justiça vão a pregão",
+   "resumo": "A compra atende pacientes com decisão judicial, parte deles em diálise. São 945 embalagens de um tipo e 2.664 de outro, para um ano. As propostas vão até 15 de janeiro, às 9h.",
+   "angulo": "O preço registrado antes venceu em 1º/9/2026. O próprio edital admite que a cidade já sofreu medidas como multa ou bloqueio de verba por descumprir decisões.",
+   "fonte": "PNCP",
+   "url": "https://pncp.gov.br/app/editais/22678874000135/2027/16",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-15",
+    "texto": "Fim do prazo das propostas para as fórmulas alimentares, às 9h.",
+    "url": "https://pncp.gov.br/app/editais/22678874000135/2027/16"
+   }
+  ],
+  "previa": "1-1k7k2tp"
+ },
+ {
+  "endereco": "cidade-quer-usina-propria-para-reciclar-entulho",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Cidade quer usina própria para reciclar entulho",
+   "resumo": "O conjunto deve processar cerca de 75 toneladas por hora e transformar resto de obra em material para ruas, estradas rurais e calçadas. As propostas vão até 20 de janeiro, às 9h.",
+   "angulo": "Desde o fim do aterro municipal, em 2025, a Prefeitura paga empresas para receber o entulho. O dinheiro vem de convênio com o Ministério Público e do município. O terreno ainda será indicado.",
+   "fonte": "PNCP",
+   "url": "https://pncp.gov.br/app/editais/22678874000135/2027/17",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2027-01-02",
+  "apuracao": {
+   "eixo": "Fiscalização",
+   "titulo": "Entulho: usina depende de ajuste no convênio com o Ministério Público",
+   "resumo": "O edital 190/2026 prevê entrega da usina montada e testada. O Ministério Público ainda analisa a mudança no plano de trabalho e nos prazos do convênio. Se o preço passar do valor do convênio, a Prefeitura cobre a diferença.",
+   "porque": "O valor estimado é sigiloso até o fim da disputa. Só então será possível saber quanto sai do caixa da cidade.",
+   "doc": "Edital no PNCP",
+   "url": "https://pncp.gov.br/app/editais/22678874000135/2027/17",
+   "docs": [],
+   "data": "2026-12-30"
+  },
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-20",
+    "texto": "Fim do prazo das propostas para a usina de reciclagem de entulho, às 9h.",
+    "url": "https://pncp.gov.br/app/editais/22678874000135/2027/17"
+   }
+  ],
+  "previa": "1-7thdp5"
+ },
+ {
+  "endereco": "fim-de-semana-tem-37-c-e-a-chuva-pode-vir-na-segunda",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Fim de semana tem 37 °C, e a chuva pode vir na segunda",
+   "resumo": "A umidade varia de 30% a 90%. Para segunda (4) e terça (5), o Inmet pôs a cidade em alerta amarelo de temporal, com vento de até 60 km/h e granizo.",
+   "angulo": "O calor continua: a máxima pode chegar a 38 °C na semana que vem. Defesa Civil: 199.",
+   "fonte": "Webterra, em O Tempo",
+   "url": "https://www.otempo.com.br/parceiros/webterra/2027/1/2/primeiro-fim-de-semana-de-2027-sera-de-calor-em-montes-claros-segundo-o-inmet",
+   "data": "2027-01-02"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-bvcrwe"
+ },
+ {
+  "endereco": "concurso-estadual-com-307-vagas-tera-prova-na-cidade",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Concurso estadual com 307 vagas terá prova na cidade",
+   "resumo": "As vagas são para seis órgãos do estado, a maioria da área ambiental: 86 de nível médio e 221 de superior. O salário básico vai de R$ 1.602,84 a R$ 4.551,10. A inscrição abre em 1º de março e custa R$ 60 ou R$ 90.",
+   "angulo": "A prova é em 16 de maio, às 13h30. Quem quer isenção da taxa só pode pedir de 1º a 3 de março.",
+   "fonte": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/semad-arsae-artemig-feam-ief-e-igam-mg-abrem-concurso-unificado-com-307-vagas",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-03-01",
+    "texto": "Abre a inscrição no concurso estadual de 307 vagas, com pedido de isenção da taxa até o dia 3.",
+    "url": "https://www.pciconcursos.com.br/noticias/semad-arsae-artemig-feam-ief-e-igam-mg-abrem-concurso-unificado-com-307-vagas"
+   }
+  ],
+  "previa": "1-19blkqw"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-56-4-milhoes-em-compras-75-em-saude",
+  "publicada": "2027-01-02",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 56,4 milhões em compras, 75% em saúde",
+   "resumo": "Foram 75 licitações e contratações de 13/11 a 2/1. Vários postos de saúde, de cerca de R$ 3 milhões cada, estão entre as maiores. Total e percentual são cálculo do observatório.",
+   "porque": "O contrato de R$ 109,6 milhões com o hospital, sem disputa, é de 4/11 e ficou fora deste período.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=22678874000135",
+   "docs": [],
+   "data": "2027-01-02"
+  },
+  "fatos": [],
+  "previa": "1-8c67nk"
  }
 ]
